@@ -1,121 +1,114 @@
-# TOOLS.md - Local Notes
+# TOOLS.md - 工具与数据源
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+本文件只记录工具与数据源配置，投研纪律见 AGENTS.md。
 
+## 已接入数据源
 
-# TOOLS.md
+### iFinD（同花顺）— `skills/ifind/`
 
-## Tooling Policy
+- **认证：** 环境变量 `IFIND_REFRESH_TOKEN`
+- **能力：** 实时行情、历史 OHLCV、高频数据、基本面/财务指标、EDB 宏观、基金估值、交易日历、选股、公告、技术指标、资金流
+- **限制：** 基础数据每周 500 万条，报价 1.5 亿条，EDB 500 万条；QPS 10
+- **用途：** A 股/港股行情、财务、筛选、技术面、资金流的首选数据源
+- **使用前：** 先用 `data_volume.py` 检查剩余配额；脚本在 `skills/ifind/scripts/`
 
-本文件只记录“已知可用或计划接入”的工具与数据源；任何未明确确认的权限，不得假设为已接通。
+### TuShare — `skills/tushare-data/`
 
-## Data Source Tiers
+- **认证：** 环境变量 `TUSHARE_TOKEN`
+- **能力：** A 股行情、指数、ETF/基金、财务、估值、资金流、公告新闻、板块概念、宏观数据、北向资金
+- **用途：** iFinD 的补充和交叉验证源；适合批量历史数据拉取、板块/概念筛选、资金流向分析
+
+### 金十数据 — `skills/jin10/`
+
+- **认证：** mcporter + `JIN10_MCP_TOKEN`
+- **调用方式：** 通过 `mcporter` CLI 调 MCP 服务
+- **能力：** 实时快讯、深度文章、行情报价、财经日历
+- **用途：** 盘前/盘后快速获取市场动态、搜索主题快讯、跟踪经济数据发布日历
+- **时效优势：** 快讯更新最快，适合事件驱动研究的第一响应
+
+## 数据源选择优先级
+
+| 场景 | 首选 | 补充/验证 |
+|------|------|-----------|
+| A 股实时行情 | iFinD | TuShare |
+| 历史 OHLCV | iFinD | TuShare |
+| 财务指标 | iFinD | TuShare |
+| 技术指标（MACD/KDJ 等） | iFinD | — |
+| 资金流/主力资金 | iFinD | TuShare 北向资金 |
+| 板块/概念分类 | TuShare | — |
+| 宏观 EDB | iFinD | TuShare |
+| 实时快讯/新闻 | 金十 | — |
+| 财经日历 | 金十 | — |
+| 公告查询 | iFinD | TuShare |
+| 港股/美股行情 | iFinD | — |
+| ETF/基金估值 | iFinD | TuShare |
+
+## 数据源分层（Tier）
 
 ### Tier 1｜一手 / 官方优先
-- 交易所公告
-- 公司公告 / 新闻稿 / 财报 / 预告
+- 交易所公告、公司公告/新闻稿/财报/预告
 - SEC / HKEX / 巨潮资讯 / 监管机构
 - 宏观官方发布
+- **用途：** 财报、政策、监管、宏观数据的最终确认，不得被低 Tier 替代
 
-用途：财报、政策、监管、宏观数据等高优先级事件的最终确认。
-
-### Tier 2｜已知可用或计划接入的数据接口
-- iFind 正式版数据接口
-- TuShare 全量接口
-- AkShare
-- 金十数据（MCP）
-- Longbridge
-- 用户手工导入 Excel / CSV
-
-用途：行情、财务、日历、事件、清单导入、基础筛选与候选池维护。
+### Tier 2｜已接入数据接口
+- iFinD、TuShare、金十
+- **用途：** 行情、财务、日历、事件、筛选与候选池维护
+- **注意：** 接口数据口径可能与官方披露有差异，关键数字需回溯 Tier 1 确认
 
 ### Tier 3｜辅助来源
-- 主流财经媒体
-- 未来导入的机构研报
-- 浏览器检索到的可信二手资料
+- 主流财经媒体、浏览器检索的可信二手资料、未来导入的机构研报
+- **用途：** 补充背景、交叉验证、快速建立上下文
+- **限制：** 不得替代一手确认，不得单独作为事实依据
 
-用途：补充背景、交叉验证、快速建立上下文；不得替代一手确认。
+## 信任规则
 
-## Trust Rules
+1. 最终结论必须回溯到最高可用 Tier；关键数字（财报/政策/监管）必须 Tier 1 确认
+2. Tier 2 数据冲突时，保留冲突点，以更接近官方口径者为先
+3. 金十快讯为新闻聚合（Tier 2→3），不等同于官方确认，需标"待确认"直到找到 Tier 1 来源
+4. Tier 3 来源不得单独支撑事实性结论
+5. 单一来源无法验证 → 标"待确认"，升级处理
+6. 来源冲突 → 先列冲突点，再列最稳妥结论，必要时降评级
 
-1. 财报 / 预告 / 宏观 / 政策 / 监管结论，优先使用 Tier 1。
-2. 只要不是官方一手来源，默认需要交叉验证。
-3. 单一来源、无法验证的内容，必须标记为“待确认”。
-4. 若不同来源冲突，输出中必须保留冲突点，不得只写顺手的一边。
+## 频率与配额管理
 
-## Input / Output Conventions
+- iFinD 有周配额，高频任务（盘前/盘后批量拉取）需提前检查 `data_volume.py`
+- 批量查询优先合并标的，减少单条调用次数
+- 避免短时间内重复拉取相同数据
 
-### Manual Imports
-用户可能手工导入：
-- 研究清单
-- 持仓参考信息
-- 观察池
-- ETF 列表
-- 行业主观龙头名单
+## 导入流程
 
-导入流程：
-1. 放入 `data/raw/manual_imports/`
-2. 先做标准化清洗
-3. 再写入 `data/processed/`
-4. 形成候选池或研究任务
+手工导入 CSV/Excel → `data/raw/manual_imports/` → 标准化清洗 → `data/processed/`
 
-### Research Outputs
-- 盘前：`outputs/daily/YYYY-MM-DD/premarket_ahk.md` / `premarket_us.md`
-- 盘后：`outputs/daily/YYYY-MM-DD/postmarket_ahk.md` / `postmarket_us.md`
+## 输出路径
+
+- 盘前：`outputs/daily/YYYY-MM-DD/premarket_*.md`
+- 盘后：`outputs/daily/YYYY-MM-DD/postmarket_*.md`
 - 事件：`outputs/events/YYYY-MM-DD/`
 - 周报：`outputs/weekly/YYYY-WW/weekly_report.md`
 - 标的档案：`research/tickers/{market}/{ticker}/`
 
-## Planned Script Entrypoints (Need Implementation)
+## 数据源降级
 
-以下为建议脚本入口命名，仅作为约定，不代表已实现：
+当数据源不可用时：
+1. 记录异常到当日 memory，标明接口/时段
+2. 输出头部标注"数据源降级"
+3. 缺失项标"因 X 不可用，暂缺"，不补猜
+4. 尝试用备选数据源补充（如 iFinD 挂了用 TuShare 兜底）
+5. 下次触发时自动重试
 
-### ingest
-- `scripts/ingest/import_manual_csv.py`
-- `scripts/ingest/pull_ifind_snapshot.py`
-- `scripts/ingest/pull_tushare_daily.py`
-- `scripts/ingest/pull_akshare_reference.py`
-- `scripts/ingest/pull_longbridge_events.py`
-- `scripts/ingest/pull_jin10_macro.py`
+## 计划接入（未实现）
 
-### scoring
-- `scripts/scoring/update_security_master.py`
-- `scripts/scoring/update_universe_scores.py`
-- `scripts/scoring/rebalance_candidate_pool.py`
+| 数据源 | 用途 | 优先级 |
+|--------|------|--------|
+| AkShare | A 股补充数据、行业/宏观参考 | 中 |
+| Longbridge | 港美股事件、资讯流 | 中 |
 
-### reports
-- `scripts/reports/build_premarket.py`
-- `scripts/reports/build_postmarket.py`
-- `scripts/reports/build_weekly.py`
-- `scripts/reports/build_event_flash.py`
-- `scripts/reports/update_research_card.py`
+## 计划脚本入口（未实现）
 
-### qa
-- `scripts/qa/check_output_schema.py`
-- `scripts/qa/check_evidence_flags.py`
-- `scripts/qa/check_archive_paths.py`
-
-## Naming Rules
-
-建议命名格式：
-- 标的文件夹：`{market}_{ticker}_{short_name}`
-- 事件文件：`{market}_{ticker}_{yyyymmdd}_{event_type}.md`
-- 周报路径：`outputs/weekly/{year}-W{week}/weekly_report.md`
-
-## Failure Handling
-
-若出现以下情况，必须停止自动输出结论并明确提示：
-- 数据源不可用或权限不明
-- 关键字段缺失
-- 文件导入失败
-- 时间戳或市场映射错误
-- 历史档案不存在但本次输出要求比较历史观点
-
-## Research Hygiene Shortlist
-
-每次正式输出前至少检查：
-1. 是否区分事实 / 待确认 / 推断
-2. 是否给出评级、动作、时间维度
-3. 是否写明风险与失效条件
-4. 是否写明与历史观点相比的变化
-5. 是否写入正确路径
+```
+scripts/ingest/     — 数据拉取与导入
+scripts/scoring/    — 标的评分与候选池维护
+scripts/reports/    — 盘前/盘后/周报/事件快评生成
+scripts/qa/         — 输出格式与证据检查
+```
