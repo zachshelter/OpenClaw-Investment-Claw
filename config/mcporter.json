@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "zread": {
+      "baseUrl": "https://api.z.ai/api/mcp/zread/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZAI_MCP_KEY}"
+      }
+    },
+    "jin10": {
+      "baseUrl": "https://mcp.jin10.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${JIN10_MCP_TOKEN}"
+      }
+    }
+  },
+  "imports": []
+}
