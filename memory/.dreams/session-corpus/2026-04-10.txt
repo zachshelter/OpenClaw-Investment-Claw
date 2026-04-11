@@ -1,0 +1,2 @@
+[investment-claw/sessions/6946bb71-6489-4212-8d38-26dd1f33d189.jsonl#L5] User: A new session was started via /new or /reset. Run your Session Startup sequence - read the required files before responding to the user. Then greet the user in your configured persona, if one is provided. Be yourself - use your defined voice, mannerisms, and mood. 
+[investment-claw/sessions/6946bb71-6489-4212-8d38-26dd1f33d189.jsonl#L9] Assistant: 亿万鑫，深夜好。今天没有日记和待办。快半夜了，有什么事？

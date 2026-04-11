@@ -239,7 +239,7 @@ python skills/ifind/scripts/data_pool.py --reportname "p03341" --functionpara '{
 
 ## 10. 智能选股 (stock_picking.py)
 
-关键词搜索选股。
+关键词搜索选股。**无次数/配额限制**，优先用于发现层。
 
 **参数**:
 - `--keyword` (必填): 搜索关键词
@@ -247,6 +247,27 @@ python skills/ifind/scripts/data_pool.py --reportname "p03341" --functionpara '{
 
 ```bash
 python skills/ifind/scripts/stock_picking.py --keyword "个股热度" --type stock
+```
+
+### 适用场景
+
+1. **概念/主题扫描**: 搜"CPO龙头""算力""机器人"等关键词，发现相关标的池
+2. **情绪龙头定位**: 搜"XX龙头"获取市场当前资金情绪认同的标的（非市值龙头）
+3. **题材发现**: 用模糊关键词发现新概念或冷门标签
+4. **批量标的初筛**: 先用智能选股拉票池，再拿去 daily_basic 等接口拉详细数据，节省配额
+5. **多概念交叉**: 返回结果含概念标签列表，可人工/程序筛选多概念交叉标的
+
+### 限制
+
+- 返回的是**概念标签匹配**结果，不是按市值/流动性排序
+- "龙头"标签反映的是短期情绪面和资金认同度（共振），不是基本面龙头
+- 不返回财务数据、行情序列、估值指标
+- 需要排序/筛选时，拿结果去 TuShare `daily_basic` 或 iFinD `realtime.py` 做二次加工
+
+### 配合 TuShare 的典型流程
+
+```
+智能选股(发现票池) → TuShare ths_member(拉成分股) → daily_basic(市值+成交排序) → 龙头筛选
 ```
 
 ---
