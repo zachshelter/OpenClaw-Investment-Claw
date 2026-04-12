@@ -1,0 +1,21 @@
+rule_id,match_field,match_mode,match_value,positive_baskets,negative_baskets,min_aligned_hits,notes
+geo_hormuz,dedupe_key,exact,geopolitics.middle-east.hormuz,资源|防守风格,高估值成长|港股成长|风险偏好,2,霍尔木兹与中东升级先看资源与防守受益，成长承压
+geo_escalation,dedupe_key,exact,geopolitics.middle-east.escalation,资源|防守风格,高估值成长|港股成长|风险偏好,2,地缘升级先按风险偏好受压和资源受益处理
+geo_easing,dedupe_key,exact,geopolitics.middle-east.easing,风险偏好|高估值成长|港股成长,资源|防守风格,2,地缘缓和或谈判推进先看成长与风险偏好修复
+us_iran_progress,dedupe_key,exact,geopolitics.middle-east.us-iran-progress,风险偏好|高估值成长|港股成长,资源|防守风格,2,美伊谈判推进先看风险偏好修复
+us_iran_breakdown,dedupe_key,exact,geopolitics.middle-east.us-iran-breakdown,资源|防守风格,高估值成长|港股成长|风险偏好,2,美伊谈判破裂或制裁升级先看风险偏好受压和资源受益
+us_iran_stalemate,dedupe_key,exact,geopolitics.middle-east.us-iran-stalemate,,,,美伊谈判僵持先保留为观察线索，不做方向性篮子验证
+geo_impact,dedupe_key,exact,geopolitics.middle-east.impact,,,,地缘后果评估类 headline 先保留为观察线索，不做方向性篮子验证
+geo_reaction,dedupe_key,exact,geopolitics.middle-east.reaction,,,,官方表态/谴责/回应类 headline 先保留为观察线索，不做方向性篮子验证
+geo_middle_east,dedupe_key,prefix,geopolitics.middle-east.,资源|防守风格,高估值成长|港股成长|风险偏好,2,一般中东地缘冲突按风险偏好压制和资源受益处理
+oil_up,dedupe_key,exact,commodity.oil,资源,高估值成长|港股成长,1,油价主导时先看资源受益与成长承压
+gold_risk_off,dedupe_key,exact,commodity.gold,防守风格,风险偏好|高估值成长,1,避险金价走强对应防守偏好
+rate_up,risk_direction,exact,rate_up,防守风格,高估值成长|港股成长|科技成长|恒生科技,2,利率与美元走强先压成长风格
+risk_on,risk_direction,exact,risk_on,风险偏好|高估值成长|港股成长,防守风格,2,风险偏好修复看成长与券商等风险资产回暖
+chip_support,risk_direction,exact,chip_support,半导体|半导体设备|AI芯片/国产算力|存储芯片|科技成长,,2,芯片扶持和产业催化优先利多半导体链
+chip_restrict,risk_direction,exact,chip_restrict,,半导体|半导体设备|AI芯片/国产算力|存储芯片|科技成长,2,芯片限制和制裁优先压制半导体链
+drug_support,risk_direction,exact,drug_support,创新药|港股创新药,,1,创新药获批与支付支持优先利多医药创新链
+drug_restrict,risk_direction,exact,drug_restrict,,创新药|港股创新药,1,医药监管收紧或集采压制医药创新链
+index_inclusion,dedupe_key,exact,company.index-inclusion,存储芯片|半导体|科技成长,,1,指数纳入类事件先作为行业情绪和风格加分，不当成政策事件
+market_sentiment,dedupe_key,exact,misc.market_sentiment,风险偏好|高估值成长|港股成长,防守风格,2,泛风险偏好变化先看成长与防守相对强弱
+calendar_preview,dedupe_key,exact,calendar.preview,,,,日历预告只保留为观察线索，不做价格映射验证

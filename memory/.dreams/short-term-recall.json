@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-12T03:56:56.933Z",
+  "updatedAt": "2026-04-12T16:09:38.291Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-04-10.txt:1:1": {
       "key": "memory:memory/.dreams/session-corpus/2026-04-10.txt:1:1",
@@ -5243,20 +5243,22 @@
       "endLine": 67,
       "source": "memory",
       "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"372\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 14:32 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:66-66 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 对，**如果按“行业 ETF 也要有完整观察层”这个目标看，现在确实偏少。** ## 我的判断 当前 L2 里的 ETF 更像是： - **最低配观察层** - 不是完整的**行业 ETF 工具箱** 现在只有： - 创新药ETF - 恒生科技ETF - 机器人ETF - SPY / DIA / QQQ 这会导致两个缺口： 1. **A股主线 ETF 覆盖不完整** - AI算力 - 半导体 - 半导体设备 2. **港股行业 ETF 覆盖不够** - 港股创新药 / 医疗 -",
-      "recallCount": 2,
+      "recallCount": 3,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1.5106419536741278,
-      "maxScore": 0.8186332884400566,
+      "totalScore": 2.336550001713083,
+      "maxScore": 0.825908048038955,
       "firstRecalledAt": "2026-04-11T13:39:22.613Z",
-      "lastRecalledAt": "2026-04-11T23:57:48.581Z",
+      "lastRecalledAt": "2026-04-12T16:09:38.291Z",
       "queryHashes": [
         "b13596e16aac",
-        "365fd7cdd349"
+        "365fd7cdd349",
+        "ad42c12fe1a0"
       ],
       "recallDays": [
         "2026-04-11",
-        "2026-04-12"
+        "2026-04-12",
+        "2026-04-13"
       ],
       "conceptTags": [
         "message-id",
@@ -5729,19 +5731,24 @@
       "endLine": 334,
       "source": "memory",
       "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"322\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 12:04 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:22-22 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：够了，已经可以先搭首版框架。 你这版偏好很清晰，核心就是两条线并行： 1. **产业趋势龙头**，AI算力、半导体设备、创新药 2. **事件/资金驱动龙头**，商业航天、机器人，以及主题内短期最强资金关注标的 我先把你的框架收敛一下： ## 你的当前研究范围 ### 市场 - **先做：A股、港股** - **暂不纳入首版：美股** ### 优先行业/主题 按优先级我建议先分三层： **第一优先级** - AI算力链 - 芯片 - CPO / 光模块 - 液冷 - 光纤",
-      "recallCount": 1,
+      "recallCount": 5,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.7523305614692649,
-      "maxScore": 0.7523305614692649,
+      "totalScore": 4.11435642299394,
+      "maxScore": 0.8405064653811688,
       "firstRecalledAt": "2026-04-11T16:18:48.566Z",
-      "lastRecalledAt": "2026-04-11T16:18:48.566Z",
+      "lastRecalledAt": "2026-04-12T16:09:38.291Z",
       "queryHashes": [
-        "dc8973dce9fa"
+        "dc8973dce9fa",
+        "0c026c7d18a0",
+        "413eff3a0651",
+        "ce408345833e",
+        "ad42c12fe1a0"
       ],
       "recallDays": [
         "2026-04-12",
-        "2026-04-11"
+        "2026-04-11",
+        "2026-04-13"
       ],
       "conceptTags": [
         "message-id",
@@ -14094,15 +14101,16 @@
       "endLine": 479,
       "source": "memory",
       "snippet": "- Candidate: Assistant: 我直接把 Tier 1 来源入口补进每只档案的 `source_log.md`，优先挂官方披露入口和下一步该补的文档清单。先验证几条官方入口链接口径，免得我写进假地址。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:116-116 - recalls: 0 - status: staged - Candidate: Assistant: Tier 1 入口已经批量挂好了。我再抽查一只 A 股、一只港股，确认链接和补件清单都在。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:118-118 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 做完了。 ## 已完成 我把 **22 只 L2 个股**的 `source_log.md` 都补上了 **Tier 1 官方来源入口**： - **A股** - 巨潮资讯 - 上交所公司页 / 深交所个股信息页 - 公司 IR 待补位 - **港股** - HKEXnews 标题搜索 - 披露易主页 - 公司 IR 待补位 另外每只都补了： - **当前优先补齐文件清单** - 年报 - 最新季报/经营更新 - 业绩会材料 - 关键公告 ## 已归档 - `",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.7798450114697714,
-      "maxScore": 0.7798450114697714,
+      "totalScore": 1.617495236671882,
+      "maxScore": 0.8376502252021107,
       "firstRecalledAt": "2026-04-12T02:08:35.022Z",
-      "lastRecalledAt": "2026-04-12T02:08:35.022Z",
+      "lastRecalledAt": "2026-04-12T09:57:33.100Z",
       "queryHashes": [
-        "c433f25e0934"
+        "c433f25e0934",
+        "413eff3a0651"
       ],
       "recallDays": [
         "2026-04-12"
@@ -14252,18 +14260,20 @@
       "endLine": 395,
       "source": "memory",
       "snippet": "- - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"303\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 00:38 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:5-5 - recalls: 0 - status: staged - Candidate: Assistant: 有意思。iFinD 智能选股搜\"CPO龙头\"返回了 3 只：英唐智控、永鼎股份、沃格光电——都是带\"CPO 概念龙头\"标签的小票，明显不是按市值/流动性排的龙头，更像是**概念标签匹配**。 对比一下： | 维度 | TuShare 市值排序 TOP3 | iFinD \"CPO龙头\" | |:--|:--|:--| | 结果 | 中际旭创、新易盛、天孚通信 | 英唐智控、永鼎股份、沃格光电 | | 流通市值 | 8122亿 / 4626亿 / 2785亿 | 很小 | | 逻辑 | 市值+成交额客观排序 | 概念标签匹配 | [conf",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.7999912446449045,
-      "maxScore": 0.7999912446449045,
+      "totalScore": 1.6178796207356518,
+      "maxScore": 0.8178883760907474,
       "firstRecalledAt": "2026-04-12T02:52:54.457Z",
-      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T16:09:38.291Z",
       "queryHashes": [
-        "07e1584f040c"
+        "07e1584f040c",
+        "ad42c12fe1a0"
       ],
       "recallDays": [
-        "2026-04-12"
+        "2026-04-12",
+        "2026-04-13"
       ],
       "conceptTags": [
         "message-id",
@@ -14283,18 +14293,20 @@
       "endLine": 307,
       "source": "memory",
       "snippet": "- Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"303\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 00:38 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:5-5 - recalls: 0 - status: staged - Candidate: Assistant: 有意思。iFinD 智能选股搜\"CPO龙头\"返回了 3 只：英唐智控、永鼎股份、沃格光电——都是带\"CPO 概念龙头\"标签的小票，明显不是按市值/流动性排的龙头，更像是**概念标签匹配**。 对比一下： | 维度 | TuShare 市值排序 TOP3 | iFinD \"CPO龙头\" | |:--|:--|:--| | 结果 | 中际旭创、新易盛、天孚通信 | 英唐智控、永鼎股份、沃格光电 | | 流通市值 | 8122亿 / 4626亿 / 2785亿 | 很小 | | 逻辑 | 市值+成交额客观排序 | 概念标",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.7994981586802485,
-      "maxScore": 0.7994981586802485,
+      "totalScore": 1.61692932464998,
+      "maxScore": 0.8174311659697314,
       "firstRecalledAt": "2026-04-12T02:52:54.457Z",
-      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T16:09:38.291Z",
       "queryHashes": [
-        "07e1584f040c"
+        "07e1584f040c",
+        "ad42c12fe1a0"
       ],
       "recallDays": [
-        "2026-04-12"
+        "2026-04-12",
+        "2026-04-13"
       ],
       "conceptTags": [
         "message-id",
@@ -14593,18 +14605,21 @@
       "endLine": 287,
       "source": "memory",
       "snippet": "- Candidate: Assistant: 扫完了。结论很清楚： ## 需要改的（1 处） **`research/universe/universe_state.md`** — 停留在 2026-04-11 V6.3，缺少今天所有变动的记录： - AI算力拆分为 5 个子主题（含存储芯片拆出） - 主线优先级重算 - A/B 组匹配度体检 - ETF 主题挂法修正 ## 不需要改的 | 位置 | 原因 | |------|------| | 个股 `profile.md` / `current_card.md` 的 theme 行 | 22 只 L2 票的 theme/su - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:65-65 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 改完了。`universe_state.md` 已更新到 **V7**，记录了今天所有变动。 现在全项目口径已经完全一致，没有遗漏。回到刚才的下一步选项： 1. **写 W15 周报** — 把今天一周的工作统一收口 2. **补 A 组研究卡实质内容** — 从中际旭创、新易盛开始 3. **存储主题储备评估** — 佰维存储/江波龙是否补 B 组 4. **搭盘前/盘后自动触发** 你想先做哪个？ - confidence: 0.00 - evidence: mem",
-      "recallCount": 1,
+      "recallCount": 3,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.8156074258078403,
+      "totalScore": 2.4468222774235207,
       "maxScore": 0.8156074258078403,
       "firstRecalledAt": "2026-04-12T03:51:31.026Z",
-      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T16:09:38.291Z",
       "queryHashes": [
-        "477a421793e7"
+        "477a421793e7",
+        "ce408345833e",
+        "ad42c12fe1a0"
       ],
       "recallDays": [
-        "2026-04-12"
+        "2026-04-12",
+        "2026-04-13"
       ],
       "conceptTags": [
         "v6.3",
@@ -14624,18 +14639,21 @@
       "endLine": 1064,
       "source": "memory",
       "snippet": "- Candidate: Assistant: 扫完了。结论很清楚： ## 需要改的（1 处） **`research/universe/universe_state.md`** — 停留在 2026-04-11 V6.3，缺少今天所有变动的记录： - AI算力拆分为 5 个子主题（含存储芯片拆出） - 主线优先级重算 - A/B 组匹配度体检 - ETF 主题挂法修正 ## 不需要改的 | 位置 | 原因 | |------|------| | 个股 `profile.md` / `current_card.md` 的 theme 行 | 22 只 L2 票的 theme/su - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:65-65 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 改完了。`universe_state.md` 已更新到 **V7**，记录了今天所有变动。 现在全项目口径已经完全一致，没有遗漏。回到刚才的下一步选项： 1. **写 W15 周报** — 把今天一周的工作统一收口 2. **补 A 组研究卡实质内容** — 从中际旭创、新易盛开始 3. **存储主题储备评估** — 佰维存储/江波龙是否补 B 组 4. **搭盘前/盘后自动触发** 你想先做哪个？ - confidence: 0.00 - evidence: mem",
-      "recallCount": 1,
+      "recallCount": 3,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.8156074258078403,
+      "totalScore": 2.4468222774235207,
       "maxScore": 0.8156074258078403,
       "firstRecalledAt": "2026-04-12T03:51:31.026Z",
-      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T16:09:38.291Z",
       "queryHashes": [
-        "477a421793e7"
+        "477a421793e7",
+        "ce408345833e",
+        "ad42c12fe1a0"
       ],
       "recallDays": [
-        "2026-04-12"
+        "2026-04-12",
+        "2026-04-13"
       ],
       "conceptTags": [
         "v6.3",
@@ -14863,6 +14881,288 @@
         "candidate",
         "user",
         "conversation"
+      ]
+    },
+    "memory:memory/2026-04-12.md:535:546": {
+      "key": "memory:memory/2026-04-12.md:535:546",
+      "path": "memory/2026-04-12.md",
+      "startLine": 535,
+      "endLine": 546,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"491\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:40 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:135-135 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：这是在补 **“市场环境层”**，不是再补个股名单。 现在我们已经有了 **标的层** 和 **候选池层**，但还缺一个每天/每周都能复用的 **宏观 + 行业状态底板**。 ## 具体是两份什么文件 ### 1. `research/macro/market_state.md` 这是**市场状态总卡**，回答的是： - 现在 A 股 / 港股 / 美股是什么市场状态 - 风格偏进攻还是偏防守 - 风险偏好强不强 - 当前最重要的宏观矛盾是什么 - 这些变化会怎么影响候",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8278018863439496,
+      "maxScore": 0.8278018863439496,
+      "firstRecalledAt": "2026-04-12T04:44:22.841Z",
+      "lastRecalledAt": "2026-04-12T04:44:22.841Z",
+      "queryHashes": [
+        "0c026c7d18a0"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "135-135",
+        "reply-to-current",
+        "但还缺一个每天/每周都能复用的",
+        "research/macro/market-state.md",
+        "candidate"
+      ]
+    },
+    "memory:memory/2026-04-12.md:480:491": {
+      "key": "memory:memory/2026-04-12.md:480:491",
+      "path": "memory/2026-04-12.md",
+      "startLine": 480,
+      "endLine": 491,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"476\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:30 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:120-120 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：**严格口径下，不建议把 iFind（非智能选股）直接升成 Tier 1。** 它可以是**默认首选数据源**，但在证据分层里，**更稳的是放在 Tier 2 里做“高可信接口源”**，不要和交易所/公司公告混成一类。 ## 我为什么这么看 当前工作区里已经把规则写得比较清楚了： - **Tier 1**：交易所公告、公司公告/财报、监管原文、巨潮/HKEX/SEC 这类一手官方源 - **Tier 2**：iFind、TuShare、金十这类接口源 - **关键数字和",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.681713010129818,
+      "maxScore": 0.840856505064909,
+      "firstRecalledAt": "2026-04-12T09:57:33.100Z",
+      "lastRecalledAt": "2026-04-12T14:09:15.513Z",
+      "queryHashes": [
+        "413eff3a0651",
+        "abe82bfb451b"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "120-120",
+        "reply-to-current",
+        "不要和交易所/公司公告混成一类",
+        "公司公告/财报",
+        "巨潮/hkex/sec"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1257:1268": {
+      "key": "memory:memory/2026-04-12.md:1257:1268",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1257,
+      "endLine": 1268,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"476\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:30 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:120-120 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：**严格口径下，不建议把 iFind（非智能选股）直接升成 Tier 1。** 它可以是**默认首选数据源**，但在证据分层里，**更稳的是放在 Tier 2 里做“高可信接口源”**，不要和交易所/公司公告混成一类。 ## 我为什么这么看 当前工作区里已经把规则写得比较清楚了： - **Tier 1**：交易所公告、公司公告/财报、监管原文、巨潮/HKEX/SEC 这类一手官方源 - **Tier 2**：iFind、TuShare、金十这类接口源 - **关键数字和",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.681713010129818,
+      "maxScore": 0.840856505064909,
+      "firstRecalledAt": "2026-04-12T09:57:33.100Z",
+      "lastRecalledAt": "2026-04-12T14:09:15.513Z",
+      "queryHashes": [
+        "413eff3a0651",
+        "abe82bfb451b"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "120-120",
+        "reply-to-current",
+        "不要和交易所/公司公告混成一类",
+        "公司公告/财报",
+        "巨潮/hkex/sec"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1242:1256": {
+      "key": "memory:memory/2026-04-12.md:1242:1256",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1242,
+      "endLine": 1256,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: 我直接把 Tier 1 来源入口补进每只档案的 `source_log.md`，优先挂官方披露入口和下一步该补的文档清单。先验证几条官方入口链接口径，免得我写进假地址。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:116-116 - recalls: 0 - status: staged - Candidate: Assistant: Tier 1 入口已经批量挂好了。我再抽查一只 A 股、一只港股，确认链接和补件清单都在。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:118-118 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 做完了。 ## 已完成 我把 **22 只 L2 个股**的 `source_log.md` 都补上了 **Tier 1 官方来源入口**： - **A股** - 巨潮资讯 - 上交所公司页 / 深交所个股信息页 - 公司 IR 待补位 - **港股** - HKEXnews 标题搜索 - 披露易主页 - 公司 IR 待补位 另外每只都补了： - **当前优先补齐文件清单** - 年报 - 最新季报/经营更新 - 业绩会材料 - 关键公告 ## 已归档 - `",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8376502252021107,
+      "maxScore": 0.8376502252021107,
+      "firstRecalledAt": "2026-04-12T09:57:33.100Z",
+      "lastRecalledAt": "2026-04-12T09:57:33.100Z",
+      "queryHashes": [
+        "413eff3a0651"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "source-log.md",
+        "0.00",
+        "116-116",
+        "118-118",
+        "reply-to-current",
+        "最新季报/经营更新",
+        "candidate",
+        "assistant"
+      ]
+    },
+    "memory:memory/2026-04-12.md:500:514": {
+      "key": "memory:memory/2026-04-12.md:500:514",
+      "path": "memory/2026-04-12.md",
+      "startLine": 500,
+      "endLine": 514,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: 我顺手把这个口径也记进长期记忆了，后面不会再反复讨论同一个分层问题。再把 `MEMORY.md` 里早先残留的 diff 符号清一下，免得后面读起来别扭。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:124-124 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 改好了。 ## 已更新 ### 1. `TOOLS.md` 我已经把数据源分层正式升级成： - **Tier 1**：官方原文 / 一手披露 - **Tier 2A**：高可信结构化接口 - iFind **非智能选股** - 更接近官方转录的结构化 TuShare 字段 - **Tier 2B**：聚合接口 / 发现层 - 金十 - TuShare 部分聚合接口 - iFind **smart stock** 同时补了两点： - iFind 非智能选股 = **默认主接口** - iFin - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:125-125 - recalls: 0 - status: staged - Candidate: User: Conversation info (untrusted metadata): `",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.6308096565440435,
+      "maxScore": 0.8335377436086939,
+      "firstRecalledAt": "2026-04-12T09:57:33.100Z",
+      "lastRecalledAt": "2026-04-12T14:58:45.198Z",
+      "queryHashes": [
+        "413eff3a0651",
+        "ce408345833e"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "memory.md",
+        "0.00",
+        "124-124",
+        "reply-to-current",
+        "tools.md",
+        "125-125",
+        "candidate",
+        "assistant"
+      ]
+    },
+    "memory:memory/2026-04-12.md:273:282": {
+      "key": "memory:memory/2026-04-12.md:273:282",
+      "path": "memory/2026-04-12.md",
+      "startLine": 273,
+      "endLine": 282,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"553\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:10 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:63-63 - recalls: 0 - status: staged - Candidate: Assistant: 扫完了。结论很清楚： ## 需要改的（1 处） **`research/universe/universe_state.md`** — 停留在 2026-04-11 V6.3，缺少今天所有变动的记录： - AI算力拆分为 5 个子主题（含存储芯片拆出） - 主线优先级重算 - A/B 组匹配度体检 - ETF 主题挂法修正 ## 不需要改的 | 位置 | 原因 | |------|------| | 个股 `profile.md` / `current_card.md` 的 theme 行 | 22 只 L2 票的 th",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8146986039854167,
+      "maxScore": 0.8146986039854167,
+      "firstRecalledAt": "2026-04-12T14:58:45.198Z",
+      "lastRecalledAt": "2026-04-12T14:58:45.198Z",
+      "queryHashes": [
+        "ce408345833e"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "63-63",
+        "v6.3",
+        "a/b",
+        "profile.md",
+        "current-card.md"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1050:1059": {
+      "key": "memory:memory/2026-04-12.md:1050:1059",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1050,
+      "endLine": 1059,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"553\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:10 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:63-63 - recalls: 0 - status: staged - Candidate: Assistant: 扫完了。结论很清楚： ## 需要改的（1 处） **`research/universe/universe_state.md`** — 停留在 2026-04-11 V6.3，缺少今天所有变动的记录： - AI算力拆分为 5 个子主题（含存储芯片拆出） - 主线优先级重算 - A/B 组匹配度体检 - ETF 主题挂法修正 ## 不需要改的 | 位置 | 原因 | |------|------| | 个股 `profile.md` / `current_card.md` 的 theme 行 | 22 只 L2 票的 th",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8146986039854167,
+      "maxScore": 0.8146986039854167,
+      "firstRecalledAt": "2026-04-12T14:58:45.198Z",
+      "lastRecalledAt": "2026-04-12T14:58:45.198Z",
+      "queryHashes": [
+        "ce408345833e"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "63-63",
+        "v6.3",
+        "a/b",
+        "profile.md",
+        "current-card.md"
+      ]
+    },
+    "memory:memory/2026-04-11.md:369:390": {
+      "key": "memory:memory/2026-04-11.md:369:390",
+      "path": "memory/2026-04-11.md",
+      "startLine": 369,
+      "endLine": 390,
+      "source": "memory",
+      "snippet": "- confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:36-36 - recalls: 0 - status: staged - Candidate: Assistant: `python` 别名没配，我直接切 `python3` 继续。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:38-38 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 已经按做法 B 跑完首版。 ## 这次实际用到的数据源 - **A股主题池**：TuShare `ths_member` / `daily_basic` / `daily` - **港股恒生科技成分**：**恒生指数公司官方 factsheet** - **港股 / ETF / 美股ETF 行情**：TuShare `hk_daily` / `fund_daily` / `us_daily` ## 已生成文件 - `data/processed/universe/universe_maste - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:39-39 - recalls: 0 - stat",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.805510499360489,
+      "maxScore": 0.805510499360489,
+      "firstRecalledAt": "2026-04-12T14:58:45.198Z",
+      "lastRecalledAt": "2026-04-12T14:58:45.198Z",
+      "queryHashes": [
+        "ce408345833e"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "0.00",
+        "36-36",
+        "38-38",
+        "reply-to-current",
+        "ths-member",
+        "daily-basic",
+        "hk-daily",
+        "fund-daily"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1277:1291": {
+      "key": "memory:memory/2026-04-12.md:1277:1291",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1277,
+      "endLine": 1291,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: 我顺手把这个口径也记进长期记忆了，后面不会再反复讨论同一个分层问题。再把 `MEMORY.md` 里早先残留的 diff 符号清一下，免得后面读起来别扭。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:124-124 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 改好了。 ## 已更新 ### 1. `TOOLS.md` 我已经把数据源分层正式升级成： - **Tier 1**：官方原文 / 一手披露 - **Tier 2A**：高可信结构化接口 - iFind **非智能选股** - 更接近官方转录的结构化 TuShare 字段 - **Tier 2B**：聚合接口 / 发现层 - 金十 - TuShare 部分聚合接口 - iFind **smart stock** 同时补了两点： - iFind 非智能选股 = **默认主接口** - iFin - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:125-125 - recalls: 0 - status: staged - Candidate: User: Conversation info (untrusted metadata): `",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7972719129353496,
+      "maxScore": 0.7972719129353496,
+      "firstRecalledAt": "2026-04-12T14:58:45.198Z",
+      "lastRecalledAt": "2026-04-12T14:58:45.198Z",
+      "queryHashes": [
+        "ce408345833e"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "memory.md",
+        "0.00",
+        "124-124",
+        "reply-to-current",
+        "tools.md",
+        "125-125",
+        "candidate",
+        "assistant"
       ]
     }
   }

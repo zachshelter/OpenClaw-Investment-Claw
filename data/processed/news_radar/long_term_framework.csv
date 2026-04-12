@@ -1,0 +1,7 @@
+framework_id,framework_name,category,why_monitor,core_variables,default_assets,review_frequency,active_all_year
+geopolitics-energy,地缘与能源,macro_risk,决定原油-黄金-美元-航运-风险偏好的上层扰动,中东/霍尔木兹/俄乌/原油/天然气/航运,原油|黄金|美元|航运|风险偏好,daily,Y
+rates-fx,利率与汇率,macro_risk,决定全球成长资产折现率与跨市场资金风格,美债2Y|美债10Y|美元指数|人民币|日元,美债|美元|港股成长|高估值科技,daily,Y
+growth-inflation,增长与通胀,macro_risk,决定宏观方向与风格轮动,CPI|PPI|非农|社融|M2|PMI,利率预期|成长/周期相对表现,daily,Y
+policy-regulation,监管与产业政策,policy_risk,决定芯片/医药/平台等关键主线的中期边界,芯片限制|医保药监|产业扶持|数据监管,对应行业主线|ETF|核心池,daily,Y
+earnings-guidance,财报与经营指引,micro_risk,决定单票评级和行业兑现节奏,财报|订单|指引|capex|回购,核心池个股|行业龙头,daily,Y
+risk-sentiment,风险偏好与波动率,market_style,决定当天主线是否扩散以及盘前风格,标普期货|纳指期货|VIX|黄金|ETF相对强弱,SPY|QQQ|恒科ETF|A股主线ETF,daily,Y

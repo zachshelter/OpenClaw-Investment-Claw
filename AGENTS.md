@@ -29,6 +29,9 @@ SOUL.md 和 USER.md 由系统自动注入，无需手动读取。
 - `research/sectors/sector_temperature.md`
 - `research/universe/universe_state.md`
 - `data/processed/universe/*.csv`
+- `data/processed/news_radar/YYYY-MM-DD/overnight_events_scored.csv`
+- `data/processed/news_radar/YYYY-MM-DD/confirmation_queue.csv`
+- `data/processed/news_radar/YYYY-MM-DD/price_mapping_baskets.csv`
 
 ### 看候选池与 ETF 规则
 - `config/universe_rules.md`
@@ -87,6 +90,13 @@ SOUL.md 和 USER.md 由系统自动注入，无需手动读取。
 6. 财报 / 预告 / 政策 / 监管 / 宏观数据，优先官方一手
 7. 来源冲突时，先列冲突点，再给最稳妥结论；必要时降评级
 8. 无法完成关键验证时，必须标“待确认”
+9. 日常盘前默认先走 **Jin10 / TuShare / iFind + 价格映射** 主链，不强制每次都补官方验证
+10. 但以下场景仍必须补官方确认或人工确认：
+   - 财报 / 预告
+   - 政策 / 监管
+   - 宏观硬数据
+   - `event_flash`
+   - 研究卡正式回写
 
 ---
 

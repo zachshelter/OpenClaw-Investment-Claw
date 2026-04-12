@@ -1,0 +1,48 @@
+{
+  "XAUUSD": {
+    "close": "4749.31",
+    "code": "XAUUSD",
+    "high": "4795.08",
+    "low": "4730.86",
+    "name": "现货黄金",
+    "open": "4776.33",
+    "time": "2026-04-11T04:54:59+08:00",
+    "ups_percent": "-0.33",
+    "ups_price": "-15.58",
+    "volume": 208084
+  },
+  "USOIL": {
+    "close": "95.740",
+    "code": "USOIL",
+    "high": "100.510",
+    "low": "95.630",
+    "name": "WTI原油",
+    "open": "98.320",
+    "time": "2026-04-11T04:59:44+08:00",
+    "ups_percent": "-2.306",
+    "ups_price": "-2.260",
+    "volume": 68881
+  },
+  "USDJPY": {
+    "close": "159.275",
+    "code": "USDJPY",
+    "high": "159.367",
+    "low": "158.894",
+    "name": "美元/日元",
+    "open": "158.914",
+    "time": "2026-04-11T04:54:56+08:00",
+    "ups_percent": "0.224",
+    "ups_price": "0.356",
+    "volume": 61374
+  },
+  "SPX500": {
+    "data": null,
+    "message": "不支持该品种 \"SPX500\"，请通过 quote://codes 资源查询支持的品种列表",
+    "status": 400
+  },
+  "NAS100": {
+    "data": null,
+    "message": "不支持该品种 \"NAS100\"，请通过 quote://codes 资源查询支持的品种列表",
+    "status": 400
+  }
+}

@@ -1,0 +1,28 @@
+source_id,framework_id,source_name,category,url,priority,notes
+src-whitehouse,geopolitics-energy,白宫,official,https://www.whitehouse.gov/,high,美国总统与白宫正式口径
+src-state,geopolitics-energy,美国国务院,official,https://www.state.gov/,high,外交与谈判官方口径
+src-centcom,geopolitics-energy,US CENTCOM,official,https://www.centcom.mil/,high,中东军事行动与安全口径
+src-ofac,geopolitics-energy,OFAC,official,https://ofac.treasury.gov/,high,制裁与禁运措施
+src-ukmto,geopolitics-energy,UKMTO,shipping,https://www.ukmto.org/,high,霍尔木兹与海上安全事件官方高优先源
+src-imo,geopolitics-energy,International Maritime Organization,shipping,https://www.imo.org/,medium,国际航运与海事制度层补充
+src-eia,geopolitics-energy,美国能源信息署EIA,commodity,https://www.eia.gov/,high,原油与能源官方数据
+src-opec,geopolitics-energy,OPEC,commodity,https://www.opec.org/,high,供给与产量正式口径
+src-bls-cpi,growth-inflation,美国劳工统计局BLS,macro,https://www.bls.gov/cpi/,high,美国CPI与非农等官方发布
+src-fred,rates-fx,圣路易斯联储FRED,macro,https://fred.stlouisfed.org/,high,利率美元与宏观结构化高优先源
+src-fed,rates-fx,美联储,macro,https://www.federalreserve.gov/,high,Fed官员与政策口径
+src-treasury-us,rates-fx,美国财政部,macro,https://home.treasury.gov/,high,美债与财政部官方口径
+src-pbc,rates-fx,中国人民银行,macro,https://www.pbc.gov.cn/,high,LPR MLF 货币政策
+src-stats-cn,growth-inflation,国家统计局,macro,https://www.stats.gov.cn/,high,CPI PPI GDP PMI等
+src-bis,policy-regulation,美国商务部BIS,policy,https://www.bis.gov/,high,芯片与出口限制核心确认源
+src-ustr,policy-regulation,USTR,policy,https://ustr.gov/,medium,贸易政策与关税口径
+src-mofcom,policy-regulation,商务部,policy,https://www.mofcom.gov.cn/,high,贸易 制裁 反补贴与国内对外政策
+src-miit,policy-regulation,工信部,policy,https://www.miit.gov.cn/,high,芯片 算力 产业政策
+src-nhsa,policy-regulation,国家医保局,policy,https://www.nhsa.gov.cn/,high,医保目录与支付政策
+src-nmpa,policy-regulation,国家药监局,policy,https://www.nmpa.gov.cn/,high,药监审批与创新药政策
+src-cde,policy-regulation,CDE,policy,https://www.cde.org.cn/,high,审评与临床相关口径
+src-fda,policy-regulation,FDA,policy,https://www.fda.gov/,medium,海外审批与监管口径
+src-hkex,earnings-guidance,HKEX披露易,exchange,https://www.hkexnews.hk/,high,港股公告与财报
+src-cninfo,earnings-guidance,巨潮资讯,exchange,http://www.cninfo.com.cn/,high,A股公告与财报
+src-sec,earnings-guidance,SEC EDGAR,exchange,https://www.sec.gov/edgar/searchedgar/companysearch,high,美股官方披露
+src-ir-company,earnings-guidance,公司IR页面,company_ir,,high,重点标的公司官网IR
+src-cnsa,policy-regulation,国家航天局,policy,https://www.cnsa.gov.cn/,medium,商业航天政策与行动计划

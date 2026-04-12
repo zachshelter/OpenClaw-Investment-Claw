@@ -476,9 +476,32 @@ ETF 不放在这里，单独放在 **ETF Watchlist**。
 PM 主导；宏观、行业、事件三角色必参与；基本面按需参与。
 
 **输入源**  
-前夜美股与全球市场、金十宏观、官方政策公告、交易所公告、Longbridge 资讯、候选池日历、隔夜财报/预告。
+前夜美股与全球市场、金十宏观、官方政策公告、交易所公告、Longbridge 资讯、候选池日历、隔夜财报/预告，以及**隔夜全球风险雷达**（地缘、原油、黄金、美元、美债、全球股指期货、谈判 / 制裁 / 航运扰动）。
+
+新闻雷达当前固定分三层：
+- **长期监控框架**：定义全年常驻监控域
+- **当前风险锚**：定义最近几天到几周真正主导定价的焦点
+- **临时事件锚**：定义当天具体事件触发器
+
+首版运行文件：
+- `config/news_radar_rules.md`
+- `config/news_radar_official_sources.csv`
+- `config/news_radar_price_mapping.csv`
+- `data/processed/news_radar/long_term_framework.csv`
+- `data/processed/news_radar/current_risk_anchors.csv`
+- `scripts/ingest/fetch_news_radar.py`
+- `scripts/ingest/fetch_price_mapping.py`
+- `scripts/scoring/score_news_events.py`
+
+固定原则：
+1. 亚洲盘前**先扫全球风险雷达，再排个股重点名单**。
+2. 盘前必须区分：**长期监控框架 / 当前风险锚 / 临时事件锚**。
+3. 若缺实时新闻流，只能输出“结构简版盘前”，不得伪装成完整版。
+4. 当前阶段日常默认盘前链路以 **Jin10 / TuShare / iFind + 价格映射** 为主，不强制每次都跑官方确认；但财报 / 政策 / 监管 / 宏观硬数据，以及 `event_flash` / 研究卡正式回写，仍应补官方确认或人工确认。
+5. 价格映射不只看原油 / 黄金 / 美元，还应逐步覆盖我们关注的行业、ETF 表达层与核心个股，避免把 headline 热度误写成 A/H 已经在交易。
 
 **输出模板**  
+- 隔夜全球风险雷达
 - 全球市场回顾
 - 今日重点宏观/政策/财报日历
 - 候选池重点变化
@@ -820,7 +843,7 @@ openclaw_fin_research_os/
 
 ### 1）premarket_brief
 用途：生成亚洲盘前与美股盘前简报。  
-解决问题：把“隔夜信息 -> 今日重点 -> 候选池优先级”做成固定流程。
+解决问题：把“隔夜全球风险雷达 -> 资产映射 -> 今日重点 -> 候选池优先级”做成固定流程。
 
 ### 2）postmarket_review
 用途：生成盘后复盘。  

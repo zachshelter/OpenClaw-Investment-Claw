@@ -32,3 +32,58 @@ Corrections, insights, and knowledge gaps captured during development.
 - Last-Seen: 2026-04-12
 
 ---
+
+## [LRN-20260412-002] correction
+
+**Logged**: 2026-04-12T20:25:00+08:00
+**Priority**: high
+**Status**: pending
+**Area**: docs
+
+### Summary
+正式盘前如果只围绕候选池、主线排序、前一交易日盘后和日历生成，而没有强制扫描隔夜全球风险事件，就会漏掉真正主导当天风险偏好的关键信息。
+
+### Details
+本轮首版正式盘前样本虽然完成了个股重点名单、ETF 辅助观察层和盘中触发条件，但用户指出当前市场实际围绕美伊冲突、霍尔木兹海峡、谈判、原油与地缘风险交易，而盘前正文没有捕捉到这些主导性新闻。回查后确认：workspace 中不存在相关关键词沉淀；premarket skill 与 template 也没有把“隔夜全球风险雷达”设为强制步骤，导致盘前流程偏向当前真相源和日历，却缺少实时新闻发现层。
+
+### Suggested Action
+把正式盘前升级为“全球风险雷达 → 资产映射 → 重点名单 → 盘中触发”的固定框架；强制先扫地缘、原油、黄金、美元、美债、全球股指期货、制裁与谈判，再映射到 A/H 主线、ETF 和个股重点名单。若缺实时新闻流，只能产出结构简版盘前，不得冒充完整版。
+
+### Metadata
+- Source: user_feedback
+- Related Files: templates/premarket_template.md, skills/premarket_brief/SKILL.md, skills/premarket_brief/references/output-schema.md, outputs/daily/2026-04-13/premarket_ahk.md
+- Tags: premarket, news-radar, geopolitics, process, correction
+- See Also: LRN-20260412-001
+- Pattern-Key: harden.premarket_global_risk_scan
+- Recurrence-Count: 1
+- First-Seen: 2026-04-12
+- Last-Seen: 2026-04-12
+
+---
+
+## [LRN-20260413-001] correction
+
+**Logged**: 2026-04-13T01:02:00+08:00
+**Priority**: high
+**Status**: pending
+**Area**: docs
+
+### Summary
+执行层局部优化不应每一刀都停下来征求确认，默认应由助手直接判断推进，用户事后纠偏。
+
+### Details
+本轮新闻雷达与盘前链路细化过程中，助手连续以“这一刀要不要继续”方式逐步征求确认，虽然能降低误改风险，但明显拖慢节奏，也增加了用户管理负担。用户明确要求：这类执行层细化应由助手基于专业判断直接推进，若出现错误再由用户提示纠偏。只有当修改会触及顶层制度、长期边界、重大 tradeoff 或高风险动作时，才需要暂停征求确认。
+
+### Suggested Action
+把这条执行偏好固化到行为文档与长期记忆：默认对去噪、分类、脚本微调、盘前正文优化等执行层问题直接推进，不再一刀一确认；仅在顶层口径变化或高风险场景时停下来问。
+
+### Metadata
+- Source: user_feedback
+- Related Files: SOUL.md, MEMORY.md
+- Tags: workflow, autonomy, correction, execution
+- Pattern-Key: harden.execute_without_micro_confirmation
+- Recurrence-Count: 1
+- First-Seen: 2026-04-13
+- Last-Seen: 2026-04-13
+
+---

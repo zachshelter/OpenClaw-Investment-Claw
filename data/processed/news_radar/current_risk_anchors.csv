@@ -1,0 +1,6 @@
+anchor_id,anchor_name,anchor_type,domain,status,priority,half_life,start_date,why_now,first_impact_assets,ahk_mapping,invalidation_check,next_review_date,owner,notes
+current-middle-east-energy,中东/霍尔木兹/原油链,current,geopolitics-energy,active,high,1-10d,2026-04-12,地缘冲突与谈判消息会先影响原油黄金美元再传导到A/H风险偏好,原油|黄金|美元|航运|全球股指期货,油价上行压制高估值成长并提升航运/资源相关关注,若连续3个交易日不再主导油价与风险资产则降级,2026-04-13,旺仔,当前需特别防“只看股票不看油价/黄金/航运”
+current-us-inflation-rates,美国通胀与利率重定价,current,rates-fx,active,high,1-2w,2026-04-10,美国CPI偏强后全球成长折现率重新定价,美债10Y|美元|QQQ|恒科ETF,压制高估值成长并提升对订单与业绩验证的要求,若美债和美元回落且成长重新扩散则降级,2026-04-13,旺仔,当前与科技主线排序直接相关
+current-ahk-tech-dispersion,A/H科技成长主线内部强弱分化,current,risk-sentiment,active,high,1-2w,2026-04-12,当前不是全面风险偏好行情而是主线内部排序行情,CPO|半导体设备|创新药|恒科ETF,决定盘前重点名单不能平均分配资源,若出现全面扩散或主线切换则重评,2026-04-13,旺仔,目前CPO最强设备和创新药第二梯队
+current-innovation-drug-policy,创新药支付与政策落地,current,policy-regulation,active,medium,2-8w,2026-04-12,医保目录与商保创新药目录改善了支付环境,创新药核心票|港股创新药ETF,利好创新药中期预期但需看落地与目录覆盖,若执行弱于政策文本则降级,2026-04-19,旺仔,板块利好不等于个股同步兑现
+current-earnings-window,年报/一季报密集披露窗口,current,earnings-guidance,active,medium,1-3w,2026-04-12,硬信息密度上升会提高单票分化并改变盘前优先级,核心池个股|相关ETF,优先看硬公告而不是情绪推演,若披露密度下降则降级,2026-04-19,旺仔,适用于盘前公告扫描与event_flash升级
