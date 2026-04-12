@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-12T02:08:35.022Z",
+  "updatedAt": "2026-04-12T03:56:56.933Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-04-10.txt:1:1": {
       "key": "memory:memory/.dreams/session-corpus/2026-04-10.txt:1:1",
@@ -5083,16 +5083,18 @@
       "endLine": 102,
       "source": "memory",
       "snippet": "- evidence: memory/.dreams/session-corpus/2026-04-11.txt:72-72 - recalls: 0 - status: staged - Candidate: Assistant: 我先按流动性把这 4 类 ETF 候选找出来，再决定哪些进 L1、哪些进 L2。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:73-73 - recalls: 0 - status: staged - Candidate: Assistant: 我准备这样处理，比较稳： - **新增 4 个 ETF 到关注层** - 卫星ETF - 通信ETF - 化工ETF - 电网设备ETF - 为了不把 L2 挤爆到 30+，我会把**流动性最弱、重复度更高的机器人ETF先降到 L1** - 这样 L2 还能控制在 **30 个整** 我直接按这个执行。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:74-74 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 补进去了。 ## 本轮新增的 ETF - **159206.SZ 卫星ETF永赢** - **515880.SH 通信ETF国泰** - **159",
-      "recallCount": 2,
+      "recallCount": 4,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1.3810725046716041,
-      "maxScore": 0.7761292580029365,
+      "totalScore": 2.927128714276367,
+      "maxScore": 0.7862105827216478,
       "firstRecalledAt": "2026-04-11T13:29:44.158Z",
-      "lastRecalledAt": "2026-04-12T02:08:35.022Z",
+      "lastRecalledAt": "2026-04-12T03:56:56.933Z",
       "queryHashes": [
         "b96936fce1da",
-        "c433f25e0934"
+        "c433f25e0934",
+        "610d51daf8d7",
+        "4bfe2f39d955"
       ],
       "recallDays": [
         "2026-04-11",
@@ -5791,16 +5793,17 @@
       "endLine": 182,
       "source": "memory",
       "snippet": "- Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"320\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 11:06 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:20-20 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 你来提供更快。 直接给我这 4 类就行，我按这个建首版研究宇宙和候选池框架： 1. **关注市场** - A股 / 港股 / 美股 / ETF，哪些要做，哪些先不做 2. **关注行业/主题** - 先列 5 到 10 个你最想跟的方向 - 例如：AI算力、半导体、创新药、军工、高股息、黄金、有色、电新、机器人、消费电子 3. **偏好的标的类型** - 只看龙头 / 也看二线弹性 - 个股为主 / ETF 也要重点覆盖 - 能不能接受周期、题材、强事件驱动 4. **",
-      "recallCount": 2,
+      "recallCount": 3,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1.4625652209017515,
+      "totalScore": 2.1958977931280854,
       "maxScore": 0.7641616681783563,
       "firstRecalledAt": "2026-04-11T16:18:48.566Z",
-      "lastRecalledAt": "2026-04-12T01:57:13.837Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
       "queryHashes": [
         "dc8973dce9fa",
-        "13192490210c"
+        "13192490210c",
+        "07e1584f040c"
       ],
       "recallDays": [
         "2026-04-12",
@@ -5856,15 +5859,16 @@
       "endLine": 393,
       "source": "memory",
       "snippet": "- - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"320\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 11:06 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:20-20 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 你来提供更快。 直接给我这 4 类就行，我按这个建首版研究宇宙和候选池框架： 1. **关注市场** - A股 / 港股 / 美股 / ETF，哪些要做，哪些先不做 2. **关注行业/主题** - 先列 5 到 10 个你最想跟的方向 - 例如：AI算力、半导体、创新药、军工、高股息、黄金、有色、电新、机器人、消费电子 3. **偏好的标的类型** - 只看龙头 / 也看二线弹性 - 个股为主 / ETF 也要重点覆盖 - 能不能接受周期、题材、强事件驱动 4. **明确不碰的 [conf",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.638018879645582,
-      "maxScore": 0.638018879645582,
+      "totalScore": 1.3863208890082581,
+      "maxScore": 0.748302009362676,
       "firstRecalledAt": "2026-04-11T16:18:48.566Z",
-      "lastRecalledAt": "2026-04-11T16:18:48.566Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
       "queryHashes": [
-        "dc8973dce9fa"
+        "dc8973dce9fa",
+        "07e1584f040c"
       ],
       "recallDays": [
         "2026-04-12",
@@ -13995,15 +13999,16 @@
       "endLine": 414,
       "source": "memory",
       "snippet": "- recalls: 0 - status: staged - Candidate: Assistant: 先把当前文件结构和模板实况扫一遍，再给你一版“现在还差什么”的启动缺口清单。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:99-99 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：基础框架已经从“阻塞启动”进到“可运行但未闭环”阶段。当前 workspace 已有 `universe_master` 62 条、`candidate_pool` 22 条、`etf_watchlist` 22 条，候选池模板本身基本够用，真正的缺口主要在单票档案、日常产出、自动化和文档一致性。 ## 已就绪 - 目录骨架基本齐了 - 三张核心模板已落地 - `data/templates/universe_master.csv` - `data/templates/candidat - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:100-100 - recalls: 0 - status: staged - Candidate: User: Conversation info (untrusted metadata): ```json",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.832785432961805,
+      "totalScore": 1.5681649434697342,
       "maxScore": 0.832785432961805,
       "firstRecalledAt": "2026-04-12T02:08:35.022Z",
-      "lastRecalledAt": "2026-04-12T02:08:35.022Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
       "queryHashes": [
-        "c433f25e0934"
+        "c433f25e0934",
+        "07e1584f040c"
       ],
       "recallDays": [
         "2026-04-12"
@@ -14026,15 +14031,16 @@
       "endLine": 187,
       "source": "memory",
       "snippet": "- Candidate: - Candidate: Assistant: 先直接建，不再停在建议层。我要按当前 L2 个股池批量创建目录和基础文件，再把一版初始化口径写进去。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:102-102 - recalls: 0 - status: staged - Candidate: Assistant: 我直接批量建，不让你手工点 22 次。先从 `candidate_pool.csv` 抽名单，按模板生成每只个股的 6 个基础文件，再核一遍数量。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:103-103 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 做完了。 ## 已完成 - 为 **L2 的 22 个个股**全部建好研究档案目录 - 共创建： - **22 个目录** - **132 个文件** - 每只都包含这 6 个基础文件： - `current_card.md` - `profile.md` - `thesis_change_log.md` - `event_log.md` - `source_log.md` - `valuation.md` ## 目录位置 - `research/tickers/A/{t",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.7968556612849634,
-      "maxScore": 0.7968556612849634,
+      "totalScore": 1.5948782023864068,
+      "maxScore": 0.7980225411014434,
       "firstRecalledAt": "2026-04-12T02:08:35.022Z",
-      "lastRecalledAt": "2026-04-12T02:08:35.022Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
       "queryHashes": [
-        "c433f25e0934"
+        "c433f25e0934",
+        "18c3a49e8046"
       ],
       "recallDays": [
         "2026-04-12"
@@ -14119,15 +14125,16 @@
       "endLine": 426,
       "source": "memory",
       "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"457\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:18 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:101-101 - recalls: 0 - status: staged - Candidate: Assistant: 先直接建，不再停在建议层。我要按当前 L2 个股池批量创建目录和基础文件，再把一版初始化口径写进去。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:102-102 - recalls: 0 - status: staged - Candidate: Assistant: 我直接批量建，不让你手工点 22 次。先从 `candidate_pool.csv` 抽名单，按模板生成每只个股的 6 个基础文",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.7763271995224766,
-      "maxScore": 0.7763271995224766,
+      "totalScore": 1.5537823637560384,
+      "maxScore": 0.7774551642335618,
       "firstRecalledAt": "2026-04-12T02:08:35.022Z",
-      "lastRecalledAt": "2026-04-12T02:08:35.022Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
       "queryHashes": [
-        "c433f25e0934"
+        "c433f25e0934",
+        "18c3a49e8046"
       ],
       "recallDays": [
         "2026-04-12"
@@ -14141,6 +14148,721 @@
         "candidate-pool.csv",
         "candidate",
         "user"
+      ]
+    },
+    "memory:memory/2026-04-12.md:238:252": {
+      "key": "memory:memory/2026-04-12.md:238:252",
+      "path": "memory/2026-04-12.md",
+      "startLine": 238,
+      "endLine": 252,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"583\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:32 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:55-55 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：**W15 周报暂时不用改，最多补一条勘误/补充说明，不需要重写。** 我刚核了，`outputs/weekly/2026-W15/weekly_report.md` 的核心口径其实已经是对的： - 已写成 **AI算力拆为 5 条子主题** - 已写成 **存储芯片排第 4** - 已写成 **L2=22，A=7，B=15** - 主线 10 条排序也和现在一致 所以它**不是问题文件**，这次我们修掉的主要是： - `current_overview.md` 排序表内部",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8208115561379484,
+      "maxScore": 0.8208115561379484,
+      "firstRecalledAt": "2026-04-12T02:38:49.290Z",
+      "lastRecalledAt": "2026-04-12T02:38:49.290Z",
+      "queryHashes": [
+        "4e36782d15cf"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "55-55",
+        "reply-to-current",
+        "最多补一条勘误/补充说明",
+        "current-overview.md",
+        "candidate"
+      ]
+    },
+    "memory:memory/2026-04-12.md:298:307": {
+      "key": "memory:memory/2026-04-12.md:298:307",
+      "path": "memory/2026-04-12.md",
+      "startLine": 298,
+      "endLine": 307,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"560\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:14 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:70-70 - recalls: 0 - status: staged - Candidate: Assistant: 对本周（W15）来说，**没必要**。 ## 理由 W15 的本质是**系统基建周**，不是正常运转周。本周没有产生过任何一份正式盘前/盘后，周报如果硬补一个周五盘后，反而会出现： - 盘后复盘 vs 周报之间的口径不一致 - 为了凑格式而拉数据，不是自然流程 ## 但下周开始就不同了 正常运转后，顺序应该是： ``` 周一盘前 → 周一盘后 → ... → 周五盘后 → 周六/周日周报 ``` 周报**汇总并引用**当周的盘前/盘后，而不是独立存在。 ## 所以 **现在直接写 W15 周报，如实写\"系统基建周，无正式",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.6240253711817878,
+      "maxScore": 0.817927590915151,
+      "firstRecalledAt": "2026-04-12T02:38:49.290Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
+      "queryHashes": [
+        "4e36782d15cf",
+        "18c3a49e8046"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "70-70",
+        "本周没有产生过任何一份正式盘前/盘后",
+        "周六/周日周报",
+        "当周的盘前/盘后",
+        "candidate"
+      ]
+    },
+    "memory:memory/2026-04-12.md:303:312": {
+      "key": "memory:memory/2026-04-12.md:303:312",
+      "path": "memory/2026-04-12.md",
+      "startLine": 303,
+      "endLine": 312,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: 对本周（W15）来说，**没必要**。 ## 理由 W15 的本质是**系统基建周**，不是正常运转周。本周没有产生过任何一份正式盘前/盘后，周报如果硬补一个周五盘后，反而会出现： - 盘后复盘 vs 周报之间的口径不一致 - 为了凑格式而拉数据，不是自然流程 ## 但下周开始就不同了 正常运转后，顺序应该是： ``` 周一盘前 → 周一盘后 → ... → 周五盘后 → 周六/周日周报 ``` 周报**汇总并引用**当周的盘前/盘后，而不是独立存在。 ## 所以 **现在直接写 W15 周报，如实写\"系统基建周，无正式盘前/盘后产 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:71-71 - recalls: 0 - status: staged - Candidate: User: Note: The previous agent run was aborted by the user. Resume carefully or ask for clarification. Conversation info (untrusted metadata): ```json { \"message_id\": \"565\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:15 GMT+8\" } ``` Send",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.620153154984583,
+      "maxScore": 0.8156449670940283,
+      "firstRecalledAt": "2026-04-12T02:38:49.290Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
+      "queryHashes": [
+        "4e36782d15cf",
+        "18c3a49e8046"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "本周没有产生过任何一份正式盘前/盘后",
+        "周六/周日周报",
+        "当周的盘前/盘后",
+        "无正式盘前/盘后产",
+        "0.00",
+        "71-71",
+        "message-id",
+        "sender-id"
+      ]
+    },
+    "memory:memory/2026-04-11.md:393:395": {
+      "key": "memory:memory/2026-04-11.md:393:395",
+      "path": "memory/2026-04-11.md",
+      "startLine": 393,
+      "endLine": 395,
+      "source": "memory",
+      "snippet": "- - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"303\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 00:38 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:5-5 - recalls: 0 - status: staged - Candidate: Assistant: 有意思。iFinD 智能选股搜\"CPO龙头\"返回了 3 只：英唐智控、永鼎股份、沃格光电——都是带\"CPO 概念龙头\"标签的小票，明显不是按市值/流动性排的龙头，更像是**概念标签匹配**。 对比一下： | 维度 | TuShare 市值排序 TOP3 | iFinD \"CPO龙头\" | |:--|:--|:--| | 结果 | 中际旭创、新易盛、天孚通信 | 英唐智控、永鼎股份、沃格光电 | | 流通市值 | 8122亿 / 4626亿 / 2785亿 | 很小 | | 逻辑 | 市值+成交额客观排序 | 概念标签匹配 | [conf",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7999912446449045,
+      "maxScore": 0.7999912446449045,
+      "firstRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "queryHashes": [
+        "07e1584f040c"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "5-5",
+        "明显不是按市值/流动性排的龙头",
+        "candidate",
+        "user",
+        "conversation"
+      ]
+    },
+    "memory:memory/2026-04-11.md:303:307": {
+      "key": "memory:memory/2026-04-11.md:303:307",
+      "path": "memory/2026-04-11.md",
+      "startLine": 303,
+      "endLine": 307,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"303\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 00:38 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:5-5 - recalls: 0 - status: staged - Candidate: Assistant: 有意思。iFinD 智能选股搜\"CPO龙头\"返回了 3 只：英唐智控、永鼎股份、沃格光电——都是带\"CPO 概念龙头\"标签的小票，明显不是按市值/流动性排的龙头，更像是**概念标签匹配**。 对比一下： | 维度 | TuShare 市值排序 TOP3 | iFinD \"CPO龙头\" | |:--|:--|:--| | 结果 | 中际旭创、新易盛、天孚通信 | 英唐智控、永鼎股份、沃格光电 | | 流通市值 | 8122亿 / 4626亿 / 2785亿 | 很小 | | 逻辑 | 市值+成交额客观排序 | 概念标",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7994981586802485,
+      "maxScore": 0.7994981586802485,
+      "firstRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "queryHashes": [
+        "07e1584f040c"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "5-5",
+        "明显不是按市值/流动性排的龙头",
+        "candidate",
+        "user",
+        "conversation"
+      ]
+    },
+    "memory:memory/2026-04-11.md:298:303": {
+      "key": "memory:memory/2026-04-11.md:298:303",
+      "path": "memory/2026-04-11.md",
+      "startLine": 298,
+      "endLine": 303,
+      "source": "memory",
+      "snippet": "918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:14-14 - recalls: 0 - status: staged - Candidate: Assistant: 好，盘点完毕。 --- ## 启动缺口清单 ### 🔴 关键缺失（阻塞日常运转） | # | 缺失项 | 说明 | |---|--------|------| | 1 | **核心候选池无数据** | `candidate_pool.csv` 只有表头，0 条标的。没有候选池就无法做盘前/盘后/周报 | | 2 | **重点研究宇宙（L1）无数据** | `universe_master.csv` 只有表头，L1=80-120 个标的未填充 | | 3 | **输出目录未创建** - confidence: 0.73 - evidence: memory/2026-04-11.md:245-263 - recalls: 3 - status: staged - Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"303\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7719032924087037,
+      "maxScore": 0.7719032924087037,
+      "firstRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "queryHashes": [
+        "07e1584f040c"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "0.00",
+        "14-14",
+        "candidate-pool.csv",
+        "没有候选池就无法做盘前/盘后/周报",
+        "universe-master.csv",
+        "80-120",
+        "0.73",
+        "memory/2026-04-11.md"
+      ]
+    },
+    "memory:memory/2026-04-11.md:303:308": {
+      "key": "memory:memory/2026-04-11.md:303:308",
+      "path": "memory/2026-04-11.md",
+      "startLine": 303,
+      "endLine": 308,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"303\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 00:38 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:5-5 - recalls: 0 - status: staged - Candidate: Assistant: 有意思。iFinD 智能选股搜\"CPO龙头\"返回了 3 只：英唐智控、永鼎股份、沃格光电——都是带\"CPO 概念龙头\"标签的小票，明显不是按市值/流动性排的龙头，更像是**概念标签匹配**。 对比一下： | 维度 | TuShare 市值排序 TOP3 | iFinD \"CPO龙头\" | |:--|:--|:--| | 结果 | 中际旭创、新易盛、天孚通信 | 英唐智控、永鼎股份、沃格光电 | | 流通市值 | 8122亿 / 4626亿 / 2785亿 | 很小 | | 逻辑 | 市值+成交额客观排序 | 概念标",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7561539970095027,
+      "maxScore": 0.7561539970095027,
+      "firstRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "queryHashes": [
+        "07e1584f040c"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "5-5",
+        "明显不是按市值/流动性排的龙头",
+        "candidate",
+        "user",
+        "conversation"
+      ]
+    },
+    "memory:memory/2026-04-12.md:178:182": {
+      "key": "memory:memory/2026-04-12.md:178:182",
+      "path": "memory/2026-04-12.md",
+      "startLine": 178,
+      "endLine": 182,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"320\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 11:06 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:20-20 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 你来提供更快。 直接给我这 4 类就行，我按这个建首版研究宇宙和候选池框架： 1. **关注市场** - A股 / 港股 / 美股 / ETF，哪些要做，哪些先不做 2. **关注行业/主题** - 先列 5 到 10 个你最想跟的方向 - 例如：AI算力、半导体、创新药、军工、高股息、黄金、有色、电新、机器人、消费电子 3. **偏好的标的类型** - 只看龙头 / 也看二线弹性 - 个股为主 / ETF 也要重点覆盖 - 能不能接受周期、题",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7333325722263342,
+      "maxScore": 0.7333325722263342,
+      "firstRecalledAt": "2026-04-12T02:52:54.457Z",
+      "lastRecalledAt": "2026-04-12T02:52:54.457Z",
+      "queryHashes": [
+        "07e1584f040c"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "20-20",
+        "reply-to-current",
+        "关注行业/主题",
+        "candidate",
+        "user"
+      ]
+    },
+    "memory:memory/2026-04-12.md:655:674": {
+      "key": "memory:memory/2026-04-12.md:655:674",
+      "path": "memory/2026-04-12.md",
+      "startLine": 655,
+      "endLine": 674,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"427\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 21:39 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:167-167 - recalls: 0 - status: staged - Candidate: Assistant: 先把这 6 个技能现状和你前面固化下来的框架对一遍，找出该保留、该删、该重写的地方。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:168-168 - recalls: 0 - status: staged - Candidate: Assistant: 我准备直接重写这 7 个 SKILL.md 的正文口径，不只修句子，重点把“个股核心池 / ETF watchlist 分层、leader 规则",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8313509468142058,
+      "maxScore": 0.8313509468142058,
+      "firstRecalledAt": "2026-04-12T03:15:39.736Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
+      "queryHashes": [
+        "18c3a49e8046"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "167-167",
+        "168-168",
+        "skill.md",
+        "candidate",
+        "user"
+      ]
+    },
+    "memory:memory/2026-04-12.md:425:439": {
+      "key": "memory:memory/2026-04-12.md:425:439",
+      "path": "memory/2026-04-12.md",
+      "startLine": 425,
+      "endLine": 439,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: [[reply_to_current]] 做完了。 ## 已完成 - 为 **L2 的 22 个个股**全部建好研究档案目录 - 共创建： - **22 个目录** - **132 个文件** - 每只都包含这 6 个基础文件： - `current_card.md` - `profile.md` - `thesis_change_log.md` - `event_log.md` - `source_log.md` - `valuation.md` ## 目录位置 - `research/tickers/A/{ticker}/` - - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:107-107 - recalls: 0 - status: staged - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"464\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:23 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\":",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7719032924087037,
+      "maxScore": 0.7719032924087037,
+      "firstRecalledAt": "2026-04-12T03:15:39.736Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
+      "queryHashes": [
+        "18c3a49e8046"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "reply-to-current",
+        "current-card.md",
+        "profile.md",
+        "thesis-change-log.md",
+        "event-log.md",
+        "source-log.md",
+        "valuation.md",
+        "research/tickers/a"
+      ]
+    },
+    "memory:memory/2026-04-12.md:183:188": {
+      "key": "memory:memory/2026-04-12.md:183:188",
+      "path": "memory/2026-04-12.md",
+      "startLine": 183,
+      "endLine": 188,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: Assistant: 先直接建，不再停在建议层。我要按当前 L2 个股池批量创建目录和基础文件，再把一版初始化口径写进去。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:102-102 - recalls: 0 - status: staged - Candidate: Assistant: 我直接批量建，不让你手工点 22 次。先从 `candidate_pool.csv` 抽名单，按模板生成每只个股的 6 个基础文件，再核一遍数量。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:103-103 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 做完了。 ## 已完成 - 为 **L2 的 22 个个股**全部建好研究档案目录 - 共创建： - **22 个目录** - **132 个文件** - 每只都包含这 6 个基础文件： - `current_card.md` - `profile.md` - `thesis_change_log.md` - `event_log.md` - `source_log.md` - `valuation.md` ## 目录位置 - `research/tickers/A/{t",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7543949034917247,
+      "maxScore": 0.7543949034917247,
+      "firstRecalledAt": "2026-04-12T03:15:39.736Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
+      "queryHashes": [
+        "18c3a49e8046"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "0.00",
+        "102-102",
+        "candidate-pool.csv",
+        "103-103",
+        "reply-to-current",
+        "current-card.md",
+        "profile.md",
+        "thesis-change-log.md"
+      ]
+    },
+    "memory:memory/2026-04-12.md:178:183": {
+      "key": "memory:memory/2026-04-12.md:178:183",
+      "path": "memory/2026-04-12.md",
+      "startLine": 178,
+      "endLine": 183,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"320\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 11:06 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:20-20 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 你来提供更快。 直接给我这 4 类就行，我按这个建首版研究宇宙和候选池框架： 1. **关注市场** - A股 / 港股 / 美股 / ETF，哪些要做，哪些先不做 2. **关注行业/主题** - 先列 5 到 10 个你最想跟的方向 - 例如：AI算力、半导体、创新药、军工、高股息、黄金、有色、电新、机器人、消费电子 3. **偏好的标的类型** - 只看龙头 / 也看二线弹性 - 个股为主 / ETF 也要重点覆盖 - 能不能接受周期、题",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.749166390202286,
+      "maxScore": 0.749166390202286,
+      "firstRecalledAt": "2026-04-12T03:15:39.736Z",
+      "lastRecalledAt": "2026-04-12T03:15:39.736Z",
+      "queryHashes": [
+        "18c3a49e8046"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "20-20",
+        "reply-to-current",
+        "关注行业/主题",
+        "candidate",
+        "user"
+      ]
+    },
+    "memory:memory/2026-04-12.md:283:292": {
+      "key": "memory:memory/2026-04-12.md:283:292",
+      "path": "memory/2026-04-12.md",
+      "startLine": 283,
+      "endLine": 292,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: [[reply_to_current]] 改完了。`universe_state.md` 已更新到 **V7**，记录了今天所有变动。 现在全项目口径已经完全一致，没有遗漏。回到刚才的下一步选项： 1. **写 W15 周报** — 把今天一周的工作统一收口 2. **补 A 组研究卡实质内容** — 从中际旭创、新易盛开始 3. **存储主题储备评估** — 佰维存储/江波龙是否补 B 组 4. **搭盘前/盘后自动触发** 你想先做哪个？ - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:67-67 - recalls: 0 - status: staged - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"558\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:13 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memo",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8197223426292187,
+      "maxScore": 0.8197223426292187,
+      "firstRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "queryHashes": [
+        "477a421793e7"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "reply-to-current",
+        "universe-state.md",
+        "佰维存储/江波龙是否补",
+        "搭盘前/盘后自动触发",
+        "0.00",
+        "67-67",
+        "message-id",
+        "sender-id"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1060:1069": {
+      "key": "memory:memory/2026-04-12.md:1060:1069",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1060,
+      "endLine": 1069,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: [[reply_to_current]] 改完了。`universe_state.md` 已更新到 **V7**，记录了今天所有变动。 现在全项目口径已经完全一致，没有遗漏。回到刚才的下一步选项： 1. **写 W15 周报** — 把今天一周的工作统一收口 2. **补 A 组研究卡实质内容** — 从中际旭创、新易盛开始 3. **存储主题储备评估** — 佰维存储/江波龙是否补 B 组 4. **搭盘前/盘后自动触发** 你想先做哪个？ - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:67-67 - recalls: 0 - status: staged - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"558\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sun 2026-04-12 09:13 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memo",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8197223426292187,
+      "maxScore": 0.8197223426292187,
+      "firstRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "queryHashes": [
+        "477a421793e7"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "reply-to-current",
+        "universe-state.md",
+        "佰维存储/江波龙是否补",
+        "搭盘前/盘后自动触发",
+        "0.00",
+        "67-67",
+        "message-id",
+        "sender-id"
+      ]
+    },
+    "memory:memory/2026-04-12.md:278:287": {
+      "key": "memory:memory/2026-04-12.md:278:287",
+      "path": "memory/2026-04-12.md",
+      "startLine": 278,
+      "endLine": 287,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: 扫完了。结论很清楚： ## 需要改的（1 处） **`research/universe/universe_state.md`** — 停留在 2026-04-11 V6.3，缺少今天所有变动的记录： - AI算力拆分为 5 个子主题（含存储芯片拆出） - 主线优先级重算 - A/B 组匹配度体检 - ETF 主题挂法修正 ## 不需要改的 | 位置 | 原因 | |------|------| | 个股 `profile.md` / `current_card.md` 的 theme 行 | 22 只 L2 票的 theme/su - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:65-65 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 改完了。`universe_state.md` 已更新到 **V7**，记录了今天所有变动。 现在全项目口径已经完全一致，没有遗漏。回到刚才的下一步选项： 1. **写 W15 周报** — 把今天一周的工作统一收口 2. **补 A 组研究卡实质内容** — 从中际旭创、新易盛开始 3. **存储主题储备评估** — 佰维存储/江波龙是否补 B 组 4. **搭盘前/盘后自动触发** 你想先做哪个？ - confidence: 0.00 - evidence: mem",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8156074258078403,
+      "maxScore": 0.8156074258078403,
+      "firstRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "queryHashes": [
+        "477a421793e7"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "v6.3",
+        "a/b",
+        "profile.md",
+        "current-card.md",
+        "theme/su",
+        "0.00",
+        "65-65",
+        "reply-to-current"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1055:1064": {
+      "key": "memory:memory/2026-04-12.md:1055:1064",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1055,
+      "endLine": 1064,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: 扫完了。结论很清楚： ## 需要改的（1 处） **`research/universe/universe_state.md`** — 停留在 2026-04-11 V6.3，缺少今天所有变动的记录： - AI算力拆分为 5 个子主题（含存储芯片拆出） - 主线优先级重算 - A/B 组匹配度体检 - ETF 主题挂法修正 ## 不需要改的 | 位置 | 原因 | |------|------| | 个股 `profile.md` / `current_card.md` 的 theme 行 | 22 只 L2 票的 theme/su - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-12.txt:65-65 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 改完了。`universe_state.md` 已更新到 **V7**，记录了今天所有变动。 现在全项目口径已经完全一致，没有遗漏。回到刚才的下一步选项： 1. **写 W15 周报** — 把今天一周的工作统一收口 2. **补 A 组研究卡实质内容** — 从中际旭创、新易盛开始 3. **存储主题储备评估** — 佰维存储/江波龙是否补 B 组 4. **搭盘前/盘后自动触发** 你想先做哪个？ - confidence: 0.00 - evidence: mem",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8156074258078403,
+      "maxScore": 0.8156074258078403,
+      "firstRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "queryHashes": [
+        "477a421793e7"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "v6.3",
+        "a/b",
+        "profile.md",
+        "current-card.md",
+        "theme/su",
+        "0.00",
+        "65-65",
+        "reply-to-current"
+      ]
+    },
+    "memory:memory/2026-04-12.md:153:157": {
+      "key": "memory:memory/2026-04-12.md:153:157",
+      "path": "memory/2026-04-12.md",
+      "startLine": 153,
+      "endLine": 157,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"482\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:34 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:126-126 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：**如果按“单文件信息量最大、总览最全”看，是。** 但如果按“整个 Investment OS 的**最完整项目记录**、能单独代表当前真实状态”看，**不是**。 ## 我会这样定义它 ### `OPERATING_SYSTEM.md` 更像是： - **总纲** - **蓝图** - **设计说明书** - **制度层文档** 它最完整的地方在于： - 目标 - 角色 - 流程 - 输出体系 - 升级机制 - 节奏和操作系统级规则 所以，**它是最完整的",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7782040475798337,
+      "maxScore": 0.7782040475798337,
+      "firstRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "queryHashes": [
+        "477a421793e7"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "126-126",
+        "reply-to-current",
+        "operating-system.md",
+        "candidate",
+        "user"
+      ]
+    },
+    "memory:memory/2026-04-12.md:925:929": {
+      "key": "memory:memory/2026-04-12.md:925:929",
+      "path": "memory/2026-04-12.md",
+      "startLine": 925,
+      "endLine": 929,
+      "source": "memory",
+      "snippet": "- Candidate: - Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"482\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 23:34 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:126-126 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：**如果按“单文件信息量最大、总览最全”看，是。** 但如果按“整个 Investment OS 的**最完整项目记录**、能单独代表当前真实状态”看，**不是**。 ## 我会这样定义它 ### `OPERATING_SYSTEM.md` 更像是： - **总纲** - **蓝图** - **设计说明书** - **制度层文档** 它最完整的地方在于： - 目标 - 角色 - 流程 - 输出体系 - 升级机制 - 节奏和操作系统级规则 所以，**它是最完整的",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7782040475798337,
+      "maxScore": 0.7782040475798337,
+      "firstRecalledAt": "2026-04-12T03:51:31.026Z",
+      "lastRecalledAt": "2026-04-12T03:51:31.026Z",
+      "queryHashes": [
+        "477a421793e7"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "126-126",
+        "reply-to-current",
+        "operating-system.md",
+        "candidate",
+        "user"
+      ]
+    },
+    "memory:memory/2026-04-11.md:243:254": {
+      "key": "memory:memory/2026-04-11.md:243:254",
+      "path": "memory/2026-04-11.md",
+      "startLine": 243,
+      "endLine": 254,
+      "source": "memory",
+      "snippet": "- Candidate: User: System (untrusted): [2026-04-11 12:34:00 GMT+8] Exec completed (tidy-dai, code 0) :: done universe_rows 57 pool_rows 24 Conversation info (untrusted metadata): ```json { \"message_id\": \"349\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 12:44 G - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:45-45 - recalls: 0 - status: staged - Candidate: Assistant: [[reply_to_current]] 结论：**这版没有系统性用 iFind 做完整交叉比对，只做了少量探索性检查。** **有必要做，但我建议只对 L2 核心池做，不建议一上来把 L1 全量重跑。** ## 这版实际情况 ### 已做 - **港股恒生科技成分**：用的是**官方成分表**，这部分不需要再靠 iFind 复核 - **A股主题池、成交额、流动性**：主要用 **TuShare** - **iFind**：我用了少量探索性检查 - 配额/环境检查 - 关键词选股、龙头口径感知 - 但**没有把 iF",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8372281776456287,
+      "maxScore": 0.8372281776456287,
+      "firstRecalledAt": "2026-04-12T03:56:56.933Z",
+      "lastRecalledAt": "2026-04-12T03:56:56.933Z",
+      "queryHashes": [
+        "4bfe2f39d955"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "tidy-dai",
+        "universe-rows",
+        "pool-rows",
+        "message-id",
+        "sender-id",
+        "0.00",
+        "45-45",
+        "reply-to-current"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1552:1555": {
+      "key": "memory:memory/2026-04-12.md:1552:1555",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1552,
+      "endLine": 1555,
+      "source": "memory",
+      "snippet": "- 用户今天明确纠正了一个重要执行边界：当主题结构发生变化，特别是原“大 AI”继续拆出存储芯片等新子主题后，**不能只在现有 `universe_master` 边界内重排 L2**，而应先从更大的候选源**全量重跑 `universe_master`**，再基于新的 L1 复核和重筛 L2。 - 用户明确确认：**L1 的 40–70 只是舒适区，不是硬上限。** 若做严格全量重跑，只要研究范围仍清楚、标的质量达标，L1 可以放宽到**120 以内**，不应为了卡 70 人工砍掉本该保留的标的。 - 今天形成了一个以后要遵守的区分：**“旧 L1 边界内的全量复核/池内重排”不等于“严格意义上的全宇宙重跑”。** 以后汇报候选池结果时，必须明确到底是池内重排，还是从更大候选源重建研究宇宙。 - 今天开始产第一份正式 `postmarket_*.md` 时暴露出一个检查点：如果盘后正文遗漏了已独立维护的新主题（如存储芯片），要先检查**候选池/研究宇宙代表性是否已经同步**，不能只把问题当成文案漏写。",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.805619863386676,
+      "maxScore": 0.805619863386676,
+      "firstRecalledAt": "2026-04-12T03:56:56.933Z",
+      "lastRecalledAt": "2026-04-12T03:56:56.933Z",
+      "queryHashes": [
+        "4bfe2f39d955"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "universe-master",
+        "边界内的全量复核/池内重排",
+        "候选池/研究宇宙代表性是否已经同步",
+        "用户",
+        "今天",
+        "明确",
+        "纠正",
+        "一个"
+      ]
+    },
+    "memory:memory/2026-04-12.md:1548:1553": {
+      "key": "memory:memory/2026-04-12.md:1548:1553",
+      "path": "memory/2026-04-12.md",
+      "startLine": 1548,
+      "endLine": 1553,
+      "source": "memory",
+      "snippet": "- 受这次主题重分类直接影响的 L2 单票档案，已同步更新并应继续维持口径一致：300308.SZ 中际旭创、300502.SZ 新易盛、300394.SZ 天孚通信、688256.SH 寒武纪、688041.SH 海光信息、600406.SH 国电南瑞。 - 归档文件：`outputs/daily/2026-04-12/ai_compute_theme_split_v1.md`，后续若继续基于新分类重排主线优先级，应接着沿这份归档往下做，不要回退到旧的“大一统 AI算力”口径。 ## Durable memories added 2026-04-12 (later) - 用户今天明确纠正了一个重要执行边界：当主题结构发生变化，特别是原“大 AI”继续拆出存储芯片等新子主题后，**不能只在现有 `universe_master` 边界内重排 L2**，而应先从更大的候选源**全量重跑 `universe_master`**，再基于新的 L1 复核和重筛 L2。 - 用户明确确认：**L1 的 40–70 只是舒适区，不是硬上限。** 若做严格全量重跑，只要研究范围仍清楚、标的质量达标，L1 可以放宽到**120 以内**，不应为了卡 70 人工砍掉本该保留的标的。",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7911858540980633,
+      "maxScore": 0.7911858540980633,
+      "firstRecalledAt": "2026-04-12T03:56:56.933Z",
+      "lastRecalledAt": "2026-04-12T03:56:56.933Z",
+      "queryHashes": [
+        "4bfe2f39d955"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "300308.sz",
+        "300502.sz",
+        "300394.sz",
+        "688256.sh",
+        "688041.sh",
+        "600406.sh",
+        "universe-master",
+        "这次"
+      ]
+    },
+    "memory:memory/2026-04-11.md:78:92": {
+      "key": "memory:memory/2026-04-11.md:78:92",
+      "path": "memory/2026-04-11.md",
+      "startLine": 78,
+      "endLine": 92,
+      "source": "memory",
+      "snippet": "- Candidate: Assistant: [[reply_to_current]] 你这个判断是对的，我已经把 ETF 层补了一版。 ## 更新后 - **L1：59** - **L2：27** ## 本轮新增 / 升格 ETF ### 升格进 L2 - **512480.SH 半导体ETF** - **159516.SZ 半导体设备ETF** - **513120.SH 港股创新药ETF广发** ### 新增进 L1 - **159819.SZ 人工智能ETF易方达** --- ## 现在的 L2 候选池，27 个 ### A组，重点关注（7） 1. 中际旭创 2. 新易 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:71-71 - recalls: 0 - status: staged - Candidate: User: System (untrusted): [2026-04-11 14:36:51 GMT+8] Exec completed (delta-sh, code 0) :: done universe_rows 59 pool_rows 27 done matched 11 unmatched 2 done leader_by_flow_new N 19 Y 19 Conversation info (untrusted metadata): ```json { \"message_id\": \"378\", \"sender_id\": \"",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7711900645403031,
+      "maxScore": 0.7711900645403031,
+      "firstRecalledAt": "2026-04-12T03:56:56.933Z",
+      "lastRecalledAt": "2026-04-12T03:56:56.933Z",
+      "queryHashes": [
+        "4bfe2f39d955"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "reply-to-current",
+        "512480.sh",
+        "159516.sz",
+        "513120.sh",
+        "159819.sz",
+        "0.00",
+        "71-71",
+        "delta-sh"
+      ]
+    },
+    "memory:memory/2026-04-11.md:63:82": {
+      "key": "memory:memory/2026-04-11.md:63:82",
+      "path": "memory/2026-04-11.md",
+      "startLine": 63,
+      "endLine": 82,
+      "source": "memory",
+      "snippet": "- Candidate: User: Conversation info (untrusted metadata): ```json { \"message_id\": \"374\", \"sender_id\": \"7536918787\", \"sender\": \"Zach H\", \"timestamp\": \"Sat 2026-04-11 14:33 GMT+8\" } ``` Sender (untrusted metadata): ```json { \"label\": \"Zach H (7536918787)\", \"id\": \"7536918787\", \"name\": \"Zach H\" - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:68-68 - recalls: 0 - status: staged - Candidate: Assistant: 我先把 ETF 候选池补齐，再决定哪些进 L2、哪些留 L1。 - confidence: 0.00 - evidence: memory/.dreams/session-corpus/2026-04-11.txt:69-69 - recalls: 0 - status: staged - Candidate: Assistant: 我直接把 ETF 层补上，不只嘴上建议。 先按流动性和主题贴合度补最该补的几只。 - confidence: 0.00 - evidence: memory/.dre",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.7684157336827491,
+      "maxScore": 0.7684157336827491,
+      "firstRecalledAt": "2026-04-12T03:56:56.933Z",
+      "lastRecalledAt": "2026-04-12T03:56:56.933Z",
+      "queryHashes": [
+        "4bfe2f39d955"
+      ],
+      "recallDays": [
+        "2026-04-12"
+      ],
+      "conceptTags": [
+        "message-id",
+        "sender-id",
+        "0.00",
+        "68-68",
+        "69-69",
+        "candidate",
+        "user",
+        "conversation"
       ]
     }
   }

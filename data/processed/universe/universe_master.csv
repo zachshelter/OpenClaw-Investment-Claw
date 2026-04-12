@@ -1,63 +1,115 @@
 market,ticker,name,asset_type,sector,theme,subtheme,theme_pool_source,official_constituent_flag,is_etf,market_cap_bucket,avg_turnover_20d,avg_turnover_60d,liquidity_pass,redflag_status,leader_by_market_cap,leader_by_liquidity,leader_by_flow,leader_by_subjective_list,leader_2of3,coverage_status,manual_override,exclude_reason,notes,last_update
-A,300502.SZ,新易盛,stock,TMT,光通信/CPO,CPO/光模块,TuShare ths_member,N,N,large,182.372,175.935,Y,clean,N,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(4分,smart=Y,amt=225.95亿,chg=6.63%)",2026-04-11
-A,300308.SZ,中际旭创,stock,TMT,光通信/CPO,CPO/光模块,TuShare ths_member,N,N,mega,180.326,189.875,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(4分,smart=Y,amt=238.43亿,chg=6.01%)",2026-04-11
-A,300394.SZ,天孚通信,stock,TMT,光通信/CPO,光器件,TuShare ths_member,N,N,large,115.505,111.988,Y,clean,N,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(3分,smart=Y,amt=172.00亿,chg=3.46%)",2026-04-11
-A,000988.SZ,华工科技,stock,TMT,光通信/CPO,光模块/光器件,TuShare ths_member,N,N,large,111.42,82.543,Y,clean,N,N,N,N,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=116.21亿,chg=0.86%)",2026-04-11
-A,603986.SH,兆易创新,stock,TMT,存储芯片,存储芯片,TuShare ths_member,N,N,large,95.247,92.116,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(1分,smart=N,amt=140.80亿,chg=5.83%)",2026-04-11
-A,688256.SH,寒武纪,stock,TMT,AI芯片/国产算力,AI芯片,TuShare ths_member,N,N,mega,83.893,96.427,Y,clean,N,N,N,Y,N,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=108.40亿,chg=1.06%)",2026-04-11
-A,600487.SH,亨通光电,stock,TMT,算力基础设施,光纤/通信链路,TuShare ths_member,N,N,large,76.566,64.563,Y,clean,N,N,N,N,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=119.24亿,chg=-5.98%)",2026-04-11
-A,601138.SH,工业富联,stock,TMT,AI服务器/ODM,AI服务器/ODM,TuShare ths_member,N,N,mega,72.103,84.835,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=107.91亿,chg=2.73%)",2026-04-11
-A,002281.SZ,光迅科技,stock,TMT,光通信/CPO,光模块/光器件,TuShare ths_member,N,N,mid,56.172,43.439,Y,clean,N,N,N,N,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=108.70亿,chg=-0.25%)",2026-04-11
-A,601869.SH,长飞光纤,stock,TMT,算力基础设施,光纤/通信链路,TuShare ths_member,N,N,large,52.906,38.659,Y,clean,N,N,N,N,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=95.00亿,chg=-3.50%)",2026-04-11
-A,688008.SH,澜起科技,stock,TMT,AI芯片/国产算力,算力芯片/互连,TuShare ths_member,N,N,large,46.274,66.754,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(0分,smart=N,amt=57.81亿,chg=3.13%)",2026-04-11
-A,688041.SH,海光信息,stock,TMT,AI芯片/国产算力,AI芯片,TuShare ths_member,N,N,mega,42.25,61.586,Y,clean,Y,N,N,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=68.73亿,chg=2.12%)",2026-04-11
-A,600406.SH,国电南瑞,stock,电力设备,算力基础设施,电网设备,TuShare ths_member,N,N,large,21.295,29.846,Y,clean,N,N,N,Y,N,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(0分,smart=N,amt=16.03亿,chg=1.54%)",2026-04-11
-A,000400.SZ,许继电气,stock,电力设备,算力基础设施,电网设备,TuShare ths_member,N,N,small,7.583,14.073,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(0分,smart=N,amt=6.58亿,chg=1.68%)",2026-04-11
-A,603259.SH,药明康德,stock,医药,创新药,CXO/创新药服务,TuShare ths_member,N,N,large,40.025,38.654,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(4分,smart=Y,amt=34.50亿,chg=0.13%)",2026-04-11
-A,600276.SH,恒瑞医药,stock,医药,创新药,创新药,TuShare ths_member,N,N,large,30.272,31.038,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(4分,smart=Y,amt=33.72亿,chg=0.18%)",2026-04-11
-A,688331.SH,荣昌生物,stock,医药,创新药,创新药,TuShare ths_member,N,N,small,12.659,9.185,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(3分,smart=Y,amt=12.28亿,chg=-1.68%)",2026-04-11
-A,688235.SH,百济神州-U,stock,医药,创新药,创新药,TuShare ths_member,N,N,small,8.551,7.775,Y,clean,N,N,Y,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(2分,smart=Y,amt=6.02亿,chg=0.64%)",2026-04-11
-A,002422.SZ,科伦药业,stock,医药,创新药,创新药,TuShare ths_member,N,N,mid,6.734,5.156,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=8.60亿,chg=-0.38%)",2026-04-11
-A,688180.SH,君实生物-U,stock,医药,创新药,创新药,TuShare ths_member,N,N,small,6.676,5.338,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=6.53亿,chg=-1.35%)",2026-04-11
-A,688506.SH,百利天恒,stock,医药,创新药,创新药,TuShare ths_member,N,N,large,5.747,5.051,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=6.84亿,chg=-1.43%)",2026-04-11
-A,002371.SZ,北方华创,stock,半导体,半导体设备,刻蚀/薄膜设备,TuShare ths_member,N,N,large,32.689,38.56,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(3分,smart=Y,amt=37.24亿,chg=0.86%)",2026-04-11
-A,688012.SH,中微公司,stock,半导体,半导体设备,刻蚀设备,TuShare ths_member,N,N,large,26.965,38.81,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(3分,smart=Y,amt=30.25亿,chg=0.84%)",2026-04-11
-A,300604.SZ,长川科技,stock,半导体,半导体设备,测试设备,TuShare ths_member,N,N,mid,20.602,30.961,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(4分,smart=Y,amt=26.56亿,chg=2.87%)",2026-04-11
-A,688072.SH,拓荆科技,stock,半导体,半导体设备,薄膜沉积,TuShare ths_member,N,N,large,18.799,21.222,Y,clean,Y,N,Y,Y,Y,核心候选池,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(2分,smart=Y,amt=19.54亿,chg=1.58%)",2026-04-11
-A,688361.SH,中科飞测,stock,半导体,半导体设备,量检测设备,TuShare ths_member,N,N,mid,8.155,10.874,Y,clean,N,N,N,N,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=8.76亿,chg=-0.04%)",2026-04-11
-A,688120.SH,华海清科,stock,半导体,半导体设备,CMP设备,TuShare ths_member,N,N,mid,7.312,9.052,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(1分,smart=Y,amt=7.53亿,chg=0.75%)",2026-04-11
-A,688082.SH,盛美上海,stock,半导体,半导体设备,清洗设备,TuShare ths_member,N,N,mid,4.112,6.087,Y,clean,N,N,Y,N,N,重点研究宇宙,N,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(2分,smart=Y,amt=5.52亿,chg=1.70%)",2026-04-11
-A,300342.SZ,天银机电,stock,军工,商业航天,卫星载荷/应用链,TuShare ths_member,N,N,small,30.007,31.198,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(4分,smart=Y,amt=34.35亿,chg=3.90%)",2026-04-11
-A,600879.SH,航天电子,stock,军工,商业航天,卫星/航天电子,TuShare ths_member,N,N,mid,29.334,71.908,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(2分,smart=Y,amt=21.57亿,chg=-1.07%)",2026-04-11
-A,600118.SH,中国卫星,stock,军工,商业航天,卫星制造/应用,TuShare ths_member,N,N,mid,27.148,61.977,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(3分,smart=Y,amt=22.20亿,chg=-0.27%)",2026-04-11
-A,601698.SH,中国卫通,stock,军工,商业航天,卫星运营,TuShare ths_member,N,N,large,13.826,38.277,Y,clean,Y,N,Y,Y,Y,重点研究宇宙,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 已做iFind主题关键词交叉。 leader_by_flow=组合口径(2分,smart=Y,amt=10.41亿,chg=0.18%)",2026-04-11
-A,002050.SZ,三花智控,stock,自动化,机器人,执行器/热管理,TuShare ths_member,N,N,large,31.454,67.548,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(2分,smart=N,amt=47.04亿,chg=2.49%)",2026-04-11
-A,300124.SZ,汇川技术,stock,自动化,机器人,自动化中军,TuShare ths_member,N,N,large,14.901,21.7,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(3分,smart=N,amt=22.65亿,chg=3.13%)",2026-04-11
-A,601689.SH,拓普集团,stock,自动化,机器人,执行器/机器人零部件,TuShare ths_member,N,N,large,14.054,20.936,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(3分,smart=N,amt=21.26亿,chg=3.55%)",2026-04-11
-A,688017.SH,绿的谐波,stock,自动化,机器人,谐波减速器,TuShare ths_member,N,N,mid,9.151,16.154,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(0分,smart=N,amt=10.32亿,chg=2.37%)",2026-04-11
-A,002472.SZ,双环传动,stock,自动化,机器人,减速器,TuShare ths_member,N,N,small,4.712,7.818,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(1分,smart=N,amt=5.55亿,chg=2.97%)",2026-04-11
-A,002747.SZ,埃斯顿,stock,自动化,机器人,工业机器人,TuShare ths_member,N,N,small,2.338,4.377,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,"来源: TuShare 主题池+日频成交额/流通市值筛选；leader_by_flow 暂以流动性代理；成交额单位为亿元人民币。 iFind主题关键词未命中或结果偏噪音。 leader_by_flow=组合口径(0分,smart=N,amt=2.52亿,chg=2.15%)",2026-04-11
-ETF,515880.SH,通信ETF国泰,etf,ETF,算力基础设施,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,16.075,13.751,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,159326.SZ,电网设备ETF华夏,etf,ETF,算力基础设施,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,16.001,17.839,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,159819.SZ,人工智能ETF易方达,etf,ETF,AI芯片/国产算力,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,4.805,6.479,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,159870.SZ,化工ETF,etf,ETF,化工,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,14.769,16.754,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,512480.SH,半导体ETF,etf,ETF,半导体,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,12.312,14.27,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,159516.SZ,半导体设备ETF,etf,ETF,半导体设备,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,11.707,15.684,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,159206.SZ,卫星ETF永赢,etf,ETF,商业航天,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,9.383,17.911,Y,clean,N,N,N,N,N,ETF观察层,Y,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,513180.SH,恒生科技ETF,etf,ETF,恒生科技,港股主题ETF,manual curated + TuShare fund_daily,N,Y,na,48.362,49.856,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,159770.SZ,机器人ETF,etf,ETF,机器人,A股主题ETF,manual curated + TuShare fund_daily,N,Y,na,1.7,3.128,Y,clean,N,N,N,N,N,重点研究宇宙,Y,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-ETF,513120.SH,港股创新药ETF广发,etf,ETF,港股创新药,港股主题ETF,manual curated + TuShare fund_daily,N,Y,na,56.546,47.032,Y,clean,N,N,N,N,N,ETF观察层,Y,,来源: TuShare ETF日频数据；用于主题表达与风格观察。 ETF不以iFind stock picking做交叉。,2026-04-11
-HK,00700.HK,腾讯控股,stock,互联网,恒生科技,平台互联网,HSI official constituents,Y,N,mega,142.038,157.157,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 以官方成分为准，未额外依赖iFind。,2026-04-11
-HK,09988.HK,阿里巴巴-W,stock,互联网,恒生科技,平台互联网,HSI official constituents,Y,N,mega,119.549,133.4,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 以官方成分为准，未额外依赖iFind。,2026-04-11
-HK,01810.HK,小米集团-W,stock,科技硬件,恒生科技,科技硬件/汽车,HSI official constituents,Y,N,large,66.67,61.135,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 以官方成分为准，未额外依赖iFind。,2026-04-11
-HK,03690.HK,美团-W,stock,互联网,恒生科技,消费互联网,HSI official constituents,Y,N,large,53.567,48.378,Y,clean,Y,N,N,Y,Y,核心候选池,N,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 以官方成分为准，未额外依赖iFind。,2026-04-11
-HK,00981.HK,中芯国际,stock,半导体,恒生科技,晶圆制造,HSI official constituents,Y,N,large,36.562,41.351,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 以官方成分为准，未额外依赖iFind。,2026-04-11
-HK,09618.HK,京东集团-SW,stock,互联网,恒生科技,电商平台,HSI official constituents,Y,N,large,12.686,13.856,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 以官方成分为准，未额外依赖iFind。,2026-04-11
-HK,09926.HK,康方生物,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,mid,11.096,8.423,Y,clean,N,Y,Y,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 港股创新药暂未纳入iFind交叉，后续以产品/BD补校。,2026-04-11
-HK,01801.HK,信达生物,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,large,10.619,9.728,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 港股创新药暂未纳入iFind交叉，后续以产品/BD补校。,2026-04-11
-HK,02269.HK,药明生物,stock,医药,港股创新药,CXO/生物药服务,manual curated + TuShare hk_daily,N,N,large,10.298,13.557,Y,clean,N,Y,Y,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 港股创新药暂未纳入iFind交叉，后续以产品/BD补校。,2026-04-11
-HK,06160.HK,百济神州,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,large,7.175,7.209,Y,clean,Y,N,N,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 港股创新药暂未纳入iFind交叉，后续以产品/BD补校。,2026-04-11
-HK,09995.HK,荣昌生物,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,mid,5.227,4.055,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,来源: 恒生科技官方成分/人工精选港股创新药龙头；leader_by_flow 暂以流动性代理；成交额单位为亿港元；市值桶为人工定性。 港股创新药暂未纳入iFind交叉，后续以产品/BD补校。,2026-04-11
-US,SPY,SPDR S&P 500 ETF,etf,ETF,美股宽基,美股宽基ETF,manual curated + TuShare us_daily,N,Y,na,612.407,599.68,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare us_daily；仅作美股大盘风格锚。 ETF不以iFind stock picking做交叉。,2026-04-11
-US,QQQ,Invesco QQQ Trust,etf,ETF,美股宽基,美股宽基ETF,manual curated + TuShare us_daily,N,Y,na,373.167,401.275,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare us_daily；仅作美股大盘风格锚。 ETF不以iFind stock picking做交叉。,2026-04-11
-US,DIA,SPDR Dow Jones Industrial Average ETF,etf,ETF,美股宽基,美股宽基ETF,manual curated + TuShare us_daily,N,Y,na,31.928,33.914,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: TuShare us_daily；仅作美股大盘风格锚。 ETF不以iFind stock picking做交叉。,2026-04-11
+A,002384.SZ,东山精密,stock,TMT,AI服务器/ODM,AI服务器/ODM供应链,TuShare ths_member broad rerun,N,N,large,88.415,63.942,Y,clean,Y,Y,Y,N,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300476.SZ,胜宏科技,stock,TMT,AI服务器/ODM,AI服务器/ODM供应链,TuShare ths_member broad rerun,N,N,large,87.572,90.455,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,601138.SH,工业富联,stock,TMT,AI服务器/ODM,AI服务器/ODM,TuShare ths_member broad rerun,N,N,mega,72.103,84.835,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,000977.SZ,浪潮信息,stock,TMT,AI服务器/ODM,AI服务器/ODM,TuShare ths_member broad rerun,N,N,mid,28.297,31.394,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688256.SH,寒武纪,stock,TMT,AI芯片/国产算力,AI芯片,TuShare ths_member broad rerun,N,N,mega,83.893,96.427,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688008.SH,澜起科技,stock,TMT,AI芯片/国产算力,算力芯片/互连,TuShare ths_member broad rerun,N,N,large,46.274,66.754,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688041.SH,海光信息,stock,TMT,AI芯片/国产算力,AI芯片,TuShare ths_member broad rerun,N,N,mega,42.25,61.586,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,000938.SZ,紫光股份,stock,TMT,AI芯片/国产算力,ICT/算力平台,TuShare ths_member broad rerun,N,N,mid,27.637,21.116,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,603019.SH,中科曙光,stock,TMT,AI芯片/国产算力,服务器/算力整机,TuShare ths_member broad rerun,N,N,large,25.262,37.964,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300502.SZ,新易盛,stock,TMT,光通信/CPO,CPO/光模块,TuShare ths_member broad rerun,N,N,large,182.372,175.935,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300308.SZ,中际旭创,stock,TMT,光通信/CPO,CPO/光模块,TuShare ths_member broad rerun,N,N,mega,180.326,189.875,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300394.SZ,天孚通信,stock,TMT,光通信/CPO,光器件,TuShare ths_member broad rerun,N,N,large,115.505,111.988,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,000988.SZ,华工科技,stock,TMT,光通信/CPO,光模块/光器件,TuShare ths_member broad rerun,N,N,large,111.42,82.543,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002281.SZ,光迅科技,stock,TMT,光通信/CPO,光模块/光器件,TuShare ths_member broad rerun,N,N,mid,56.172,43.439,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300548.SZ,长芯博创,stock,TMT,光通信/CPO,光器件,TuShare ths_member broad rerun,N,N,mid,40.497,40.783,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,603259.SH,药明康德,stock,医药,创新药,CXO/创新药服务,TuShare ths_member broad rerun,N,N,large,40.025,38.654,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,600276.SH,恒瑞医药,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,large,30.272,31.038,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688331.SH,荣昌生物,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,small,12.659,9.185,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002821.SZ,凯莱英,stock,医药,创新药,CXO/创新药服务,TuShare ths_member broad rerun,N,N,mid,10.652,6.481,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300759.SZ,康龙化成,stock,医药,创新药,CXO/创新药服务,TuShare ths_member broad rerun,N,N,mid,9.836,8.034,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002422.SZ,科伦药业,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,mid,6.734,5.156,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688180.SH,君实生物-U,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,small,6.676,5.338,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002294.SZ,信立泰,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,mid,6.626,4.8,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688506.SH,百利天恒,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,large,5.747,5.051,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688578.SH,艾力斯,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,mid,4.185,4.203,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,000963.SZ,华东医药,stock,医药,创新药,创新药,TuShare ths_member broad rerun,N,N,mid,3.99,3.84,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002371.SZ,北方华创,stock,半导体,半导体设备,刻蚀/薄膜设备,TuShare ths_member broad rerun,N,N,large,32.689,38.56,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688012.SH,中微公司,stock,半导体,半导体设备,刻蚀设备,TuShare ths_member broad rerun,N,N,large,26.965,38.81,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300604.SZ,长川科技,stock,半导体,半导体设备,测试设备,TuShare ths_member broad rerun,N,N,mid,20.602,30.961,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688072.SH,拓荆科技,stock,半导体,半导体设备,薄膜沉积,TuShare ths_member broad rerun,N,N,large,18.799,21.222,Y,clean,Y,N,N,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688361.SH,中科飞测,stock,半导体,半导体设备,量检测设备,TuShare ths_member broad rerun,N,N,mid,8.155,10.874,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688120.SH,华海清科,stock,半导体,半导体设备,CMP设备,TuShare ths_member broad rerun,N,N,mid,7.312,9.052,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688037.SH,芯源微,stock,半导体,半导体设备,涂胶显影/清洗,TuShare ths_member broad rerun,N,N,mid,7.29,12.862,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688200.SH,华峰测控,stock,半导体,半导体设备,测试设备,TuShare ths_member broad rerun,N,N,mid,6.933,7.865,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688082.SH,盛美上海,stock,半导体,半导体设备,清洗设备,TuShare ths_member broad rerun,N,N,mid,4.112,6.087,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300342.SZ,天银机电,stock,军工,商业航天,卫星载荷/应用链,TuShare ths_member broad rerun,N,N,small,30.007,31.198,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,600879.SH,航天电子,stock,军工,商业航天,卫星/航天电子,TuShare ths_member broad rerun,N,N,mid,29.334,71.908,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,600118.SH,中国卫星,stock,军工,商业航天,卫星制造/应用,TuShare ths_member broad rerun,N,N,mid,27.148,61.977,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,601698.SH,中国卫通,stock,军工,商业航天,卫星运营,TuShare ths_member broad rerun,N,N,large,13.826,38.277,Y,clean,Y,N,N,Y,Y,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002151.SZ,北斗星通,stock,军工,商业航天,卫星导航/应用,TuShare ths_member broad rerun,N,N,small,12.442,20.502,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,603986.SH,兆易创新,stock,半导体,存储芯片,存储芯片,TuShare ths_member broad rerun,N,N,large,95.247,92.116,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688525.SH,佰维存储,stock,半导体,存储芯片,存储芯片,TuShare ths_member broad rerun,N,N,large,89.704,68.937,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,001309.SZ,德明利,stock,半导体,存储芯片,存储芯片,TuShare ths_member broad rerun,N,N,mid,70.224,45.27,Y,clean,N,Y,Y,N,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,301308.SZ,江波龙,stock,半导体,存储芯片,存储芯片,TuShare ths_member broad rerun,N,N,mid,53.415,52.475,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002050.SZ,三花智控,stock,自动化,机器人,执行器/热管理,TuShare ths_member broad rerun,N,N,large,31.454,67.548,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,300124.SZ,汇川技术,stock,自动化,机器人,自动化中军,TuShare ths_member broad rerun,N,N,large,14.901,21.7,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,601689.SH,拓普集团,stock,自动化,机器人,执行器/机器人零部件,TuShare ths_member broad rerun,N,N,large,14.054,20.936,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002472.SZ,双环传动,stock,自动化,机器人,减速器,TuShare ths_member broad rerun,N,N,small,4.712,7.818,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002747.SZ,埃斯顿,stock,自动化,机器人,工业机器人,TuShare ths_member broad rerun,N,N,small,2.338,4.377,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002979.SZ,雷赛智能,stock,自动化,机器人,控制器/运动控制,TuShare ths_member broad rerun,N,N,micro,1.422,2.229,N,clean,N,N,N,Y,N,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,688165.SH,埃夫特,stock,自动化,机器人,工业机器人,TuShare ths_member broad rerun,N,N,micro,1.033,1.952,N,clean,N,N,N,N,N,重点研究宇宙,Y,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,600487.SH,亨通光电,stock,TMT,算力基础设施,光纤/通信链路,TuShare ths_member broad rerun,N,N,large,76.566,64.563,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,601869.SH,长飞光纤,stock,TMT,算力基础设施,光纤/通信链路,TuShare ths_member broad rerun,N,N,large,52.906,38.659,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,002837.SZ,英维克,stock,TMT,算力基础设施,液冷/温控,TuShare ths_member broad rerun,N,N,mid,39.656,46.791,Y,clean,N,Y,Y,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,000063.SZ,中兴通讯,stock,TMT,算力基础设施,通信设备,TuShare ths_member broad rerun,N,N,large,24.9,36.755,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,600406.SH,国电南瑞,stock,电力设备,算力基础设施,电网设备,TuShare ths_member broad rerun,N,N,large,21.295,29.846,Y,clean,Y,N,N,Y,Y,核心候选池,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+A,000400.SZ,许继电气,stock,电力设备,算力基础设施,电网设备,TuShare ths_member broad rerun,N,N,small,7.583,14.073,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 大候选源全量重跑（TuShare主题池）；按新主题结构重分配；成交额单位为亿元人民币。,2026-04-12
+ETF,512980.SH,传媒ETF广发,etf,ETF,传媒,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,2.826,8.815,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159755.SZ,电池ETF广发,etf,ETF,储能电池,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,6.848,6.402,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,515790.SH,光伏ETF华泰柏瑞,etf,ETF,光伏,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,6.616,7.702,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159870.SZ,化工ETF,etf,ETF,化工,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,14.769,16.754,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,512480.SH,半导体ETF,etf,ETF,半导体,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,12.312,14.27,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159516.SZ,半导体设备ETF,etf,ETF,半导体设备,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,11.707,15.684,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159206.SZ,卫星ETF永赢,etf,ETF,商业航天,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,9.383,17.911,Y,clean,N,N,N,N,N,ETF观察层,Y,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,513180.SH,恒生科技ETF,etf,ETF,恒生科技,港股主题ETF,HSI official constituents,N,Y,na,48.362,49.856,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,512400.SH,有色金属ETF南方,etf,ETF,有色金属,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,13.818,21.052,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159732.SZ,消费电子ETF华夏,etf,ETF,消费电子,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,1.132,1.402,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,513120.SH,港股创新药ETF广发,etf,ETF,港股创新药,港股主题ETF,current ETF watchlist + TuShare,N,Y,na,56.546,47.032,Y,clean,N,N,N,N,N,ETF观察层,Y,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,516150.SH,稀土ETF嘉实,etf,ETF,稀土,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,3.091,4.092,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,515880.SH,通信ETF国泰,etf,ETF,算力基础设施,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,16.075,13.751,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159326.SZ,电网设备ETF华夏,etf,ETF,算力基础设施,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,16.001,17.839,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,512890.SH,红利低波ETF华泰柏瑞,etf,ETF,红利低波,A股风格ETF,current ETF watchlist + TuShare,N,Y,na,7.986,8.106,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,512880.SH,证券ETF国泰,etf,ETF,证券,A股金融ETF,current ETF watchlist + TuShare,N,Y,na,17.648,20.526,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159852.SZ,软件ETF嘉实,etf,ETF,软件,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,3.627,8.899,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,159851.SZ,金融科技ETF华宝,etf,ETF,金融科技,A股主题ETF,current ETF watchlist + TuShare,N,Y,na,2.933,4.651,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+ETF,512800.SH,银行ETF华宝,etf,ETF,银行,A股金融ETF,current ETF watchlist + TuShare,N,Y,na,7.928,7.839,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+HK,00700.HK,腾讯控股,stock,互联网,恒生科技,平台互联网,HSI official constituents,Y,N,mega,142.038,157.157,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09988.HK,阿里巴巴-W,stock,互联网,恒生科技,平台互联网,HSI official constituents,Y,N,mega,119.549,133.4,Y,clean,Y,Y,Y,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,01810.HK,小米集团-W,stock,科技硬件,恒生科技,科技硬件/汽车,HSI official constituents,Y,N,mega,66.67,61.135,Y,clean,Y,Y,Y,Y,Y,核心候选池,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,03690.HK,美团-W,stock,互联网,恒生科技,消费互联网,HSI official constituents,Y,N,mega,53.567,48.378,Y,clean,Y,N,N,Y,Y,核心候选池,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,01211.HK,比亚迪股份,stock,科技硬件,恒生科技,智能汽车/电动化,HSI official constituents,Y,N,mega,37.515,29.768,Y,clean,Y,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00981.HK,中芯国际,stock,半导体,恒生科技,晶圆制造,HSI official constituents,Y,N,large,36.562,41.351,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,01024.HK,快手-W,stock,互联网,恒生科技,短视频/内容平台,HSI official constituents,Y,N,large,25.573,26.56,Y,clean,N,N,N,Y,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,01347.HK,华虹半导体,stock,半导体,恒生科技,晶圆制造,HSI official constituents,Y,N,large,19.6,21.74,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09868.HK,小鹏汽车-W,stock,科技硬件,恒生科技,智能汽车,HSI official constituents,Y,N,large,13.719,11.714,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09618.HK,京东集团-SW,stock,互联网,恒生科技,电商平台,HSI official constituents,Y,N,large,12.686,13.856,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09888.HK,百度集团-SW,stock,互联网,恒生科技,搜索/AI平台,HSI official constituents,Y,N,large,10.698,16.946,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00020.HK,商汤-W,stock,科技,恒生科技,AI软件/平台,HSI official constituents,Y,N,mid,10.189,14.352,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09999.HK,网易-S,stock,互联网,恒生科技,游戏/互联网,HSI official constituents,Y,N,large,9.681,13.645,Y,clean,Y,N,N,Y,Y,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09660.HK,地平线机器人-W,stock,半导体,恒生科技,自动驾驶芯片,HSI official constituents,Y,N,mid,9.57,10.868,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,02015.HK,理想汽车-W,stock,科技硬件,恒生科技,智能汽车,HSI official constituents,Y,N,large,8.731,8.385,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09961.HK,携程集团-S,stock,互联网,恒生科技,OTA平台,HSI official constituents,Y,N,large,8.573,18.826,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,02382.HK,舜宇光学科技,stock,科技硬件,恒生科技,光学,HSI official constituents,Y,N,large,7.953,7.51,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09626.HK,哔哩哔哩-W,stock,互联网,恒生科技,内容平台,HSI official constituents,Y,N,mid,7.727,10.263,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00992.HK,联想集团,stock,科技硬件,恒生科技,PC/服务器,HSI official constituents,Y,N,large,7.051,8.903,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09863.HK,零跑汽车,stock,科技硬件,恒生科技,智能汽车,HSI official constituents,Y,N,mid,6.112,4.423,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,06690.HK,海尔智家,stock,消费电子,恒生科技,家电,HSI official constituents,Y,N,mid,4.798,3.997,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00241.HK,阿里健康,stock,互联网,恒生科技,互联网医疗,HSI official constituents,Y,N,mid,4.114,8.231,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00268.HK,金蝶国际,stock,软件,恒生科技,企业软件,HSI official constituents,Y,N,mid,3.881,5.074,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00285.HK,比亚迪电子,stock,科技硬件,恒生科技,电子制造,HSI official constituents,Y,N,large,3.734,3.364,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,06618.HK,京东健康,stock,互联网,恒生科技,互联网医疗,HSI official constituents,Y,N,mid,3.608,4.402,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09866.HK,蔚来-SW,stock,科技硬件,恒生科技,智能汽车,HSI official constituents,Y,N,mid,3.573,2.749,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00300.HK,美的集团,stock,消费电子,恒生科技,家电/机器人,HSI official constituents,Y,N,mid,3.209,3.096,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,03888.HK,金山软件,stock,软件,恒生科技,办公/游戏,HSI official constituents,Y,N,mid,2.833,3.308,Y,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,00780.HK,同程旅行,stock,互联网,恒生科技,OTA平台,HSI official constituents,Y,N,mid,1.299,1.934,N,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,01698.HK,腾讯音乐-SW,stock,互联网,恒生科技,在线音乐,HSI official constituents,Y,N,mid,1.145,0.971,N,clean,N,N,N,N,N,重点研究宇宙,N,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09926.HK,康方生物,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,mid,11.096,8.423,Y,clean,N,Y,Y,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,01801.HK,信达生物,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,large,10.619,9.728,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,02269.HK,药明生物,stock,医药,港股创新药,CXO/生物药服务,manual curated + TuShare hk_daily,N,N,large,10.298,13.557,Y,clean,Y,Y,Y,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,06160.HK,百济神州,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,large,7.175,7.209,Y,clean,Y,N,N,Y,Y,核心候选池,Y,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+HK,09995.HK,荣昌生物,stock,医药,港股创新药,港股创新药,manual curated + TuShare hk_daily,N,N,mid,5.227,4.055,Y,clean,N,N,N,Y,N,重点研究宇宙,Y,,来源: 恒生科技官方成分 + 港股创新药精选；成交额单位为亿港元。,2026-04-12
+US,SPY,SPDR S&P 500 ETF,etf,ETF,美股宽基,美股宽基ETF,manual,N,Y,na,612.407,599.68,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+US,QQQ,Invesco QQQ Trust,etf,ETF,美股宽基,美股宽基ETF,manual,N,Y,na,373.167,401.275,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
+US,DIA,SPDR Dow Jones Industrial Average ETF,etf,ETF,美股宽基,美股宽基ETF,manual,N,Y,na,31.928,33.914,Y,clean,N,N,N,N,N,ETF观察层,N,,来源: ETF观察层；用于主题表达与风格观察。,2026-04-12
