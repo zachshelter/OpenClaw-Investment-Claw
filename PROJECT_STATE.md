@@ -1,6 +1,6 @@
 # PROJECT_STATE.md - Investment OS 当前状态
 
-> 最近更新：2026-04-11 23:35（Asia/Shanghai）
+> 最近更新：2026-04-12 10:05（Asia/Shanghai）
 > 用途：记录 Investment OS 的**当前落地状态**、最新稳定口径、缺口与下一步，不替代 `OPERATING_SYSTEM.md` 的顶层设计说明。
 
 ---
@@ -57,20 +57,33 @@
   - QQQ
 
 ### 3.2 优先主题
-- AI算力
+- 光通信/CPO
+- AI芯片/国产算力
+- 算力基础设施
+- 存储芯片
+- AI服务器/ODM
 - 半导体设备
 - 创新药
 - 商业航天
 - 机器人
 
 ### 3.3 候选池结构
+- L1 当前阶段目标规模：**40–70**
 - L1 重点研究宇宙：**62**
 - L2 核心候选池（个股）：**22**
 - ETF Watchlist：**22**
+- 当前 L2 个股池市场结构：**A 股 15 / 港股 7 / 美股个股 0**
 
 ### 3.4 关键规则
 - **核心候选池默认只放个股**
 - **ETF 独立维护，不再混入核心候选池**
+- **当前阶段不使用 A/HK/US/ETF 机械均分配额**；默认按 **A 股主战场、港股精选、美股个股暂不纳入、ETF 独立维护** 执行
+- 旧的“大一统 AI算力”口径已拆成五个子主题：
+  1. 光通信/CPO
+  2. AI芯片/国产算力
+  3. 算力基础设施
+  4. 存储芯片
+  5. AI服务器/ODM
 - `leader_2of3` 只看：
   1. 市值前列
   2. 流动性前列
@@ -100,12 +113,13 @@
 
 ### 顶层制度
 - `OPERATING_SYSTEM.md`：顶层总纲
-- `AGENTS.md`：执行纪律、输出要求、升级规则
+- `AGENTS.md`：执行合同（该做什么、必须做什么、先看什么）
 - `TOOLS.md`：数据源、Tier、工具优先级
 - `MEMORY.md`：长期稳定偏好与关键口径
 
 ### 当前运行状态
 - `research/universe/universe_state.md`：L1 / L2 / ETF Watchlist 当前状态
+- `research/sectors/current_overview.md`：当前主线优先级与行业资源分配顺序
 - `data/processed/universe/universe_master.csv`：重点研究宇宙主表
 - `data/processed/universe/candidate_pool.csv`：L2 个股核心池
 - `data/processed/universe/etf_watchlist.csv`：ETF 观察层主表
@@ -128,6 +142,8 @@
 - ETF 从核心池拆出，独立为 `ETF Watchlist`
 - ETF 已分 A / B / C 三层
 - L2 个股池回补至 22 只，结构更平衡
+- 原“AI算力”主题已按方案 A 拆分为五个子主题，并同步重分类到 `universe_master` / `candidate_pool`
+- L2 个股池与 ETF Watchlist 已补首轮 `catalyst_date` 催化窗口字段，便于盘前 / 盘后与事件优先级排序
 
 ### 规则与模板
 - 完成 `universe_master.csv` / `candidate_pool.csv` / `etf_watchlist.csv` 模板落地
@@ -147,20 +163,25 @@
   - `valuation.md`
 - 已补 Tier 1 官方来源入口
 
+### 环境底板
+- `research/macro/market_state.md` 已完成轻量首版，并进一步升级为 **Tier 1 + Tier 2A 量化补全版**
+- `research/sectors/sector_temperature.md` 已完成轻量首版，并进一步升级为 **Tier 2A 量化补全版**
+- `research/sectors/current_overview.md` 已建立，用于固定当前主线优先级顺序
+- 每日复盘、周度复盘、候选池维护现在已有可直接引用的市场环境层、行业温度层和行业总览层
+
 ---
 
 ## 6. 当前缺口
 
 ### 高优先级缺口
 1. 盘前 / 盘后 / 周报还未稳定进入日常生产
-2. `research/macro/market_state.md` 仍待初始化
-3. `research/sectors/sector_temperature.md` 仍待初始化
-4. L2 个股档案的公司官网 IR 精确 URL 仍待逐只补齐
+2. L2 个股档案的公司官网 IR 精确 URL 仍待逐只补齐
+3. `market_state.md` 中两融全市场完整口径、美元指数官方 ICE 口径仍可继续升级
 
 ### 中优先级缺口
 5. `outputs/events/`、`outputs/weekly/` 仍缺正式样本
-6. `qa/scorecards/` 还未形成正式评分卡
-7. `scripts/reports/`、`scripts/qa/`、`scripts/scoring/` 仍未真正接通
+6. `qa/scorecards/` 已有首版正式评分卡，但评分频率、阻断阈值与周度复核机制仍待继续固化
+7. `scripts/reports/`、`scripts/scoring/` 仍未真正接通；`scripts/qa/` 已补口径漂移扫描脚本，QA 已有首版闭环但仍可继续强化
 
 ### 低优先级缺口
 8. `research/special_topics/` 仍为空
@@ -199,6 +220,47 @@
 - 只在聊天里形成新规则，不回写文件
 - 只改运行文件，不同步顶层口径
 - 只改总纲，不更新当前状态，导致总纲与现状脱节
+- 让 `AGENTS.md` 再次膨胀回“半总纲”，与 `OPERATING_SYSTEM.md` / `PROJECT_STATE.md` 角色重叠
+
+### 7.5 结构性变更固定同步流程（必须执行）
+适用场景：
+- 主题拆分 / 合并
+- 主线优先级重排
+- 候选池 A/B/C 机制变化
+- ETF / 个股分层变化
+- 数据源分层或证据规则调整
+
+固定顺序：
+1. 先确认本轮 **Source of Truth**
+   - 当前真相：`PROJECT_STATE.md`、`research/sectors/current_overview.md`、`research/macro/market_state.md`、`research/sectors/sector_temperature.md`、`data/processed/universe/*.csv`
+   - 模板：`templates/*.md`、`data/templates/*.csv`
+   - 历史归档：`outputs/daily/`、`outputs/weekly/`、`outputs/events/`
+2. 先改主表和状态文件，再改运行说明文件，再改受影响单票卡片，再改模板
+3. 历史归档原则上不重写正文，必要时只补附注或单独写勘误
+4. 改完后必须统一验收：
+   - 运行 `python3 scripts/qa/check_workspace_drift.py`
+   - 对本轮关键词做残留检索
+   - 若仍有残留，必须标明哪些是历史快照、哪些是待修当前文件
+
+### 7.6 当前固定 QA 入口
+- 结构变更同步清单：`qa/checklists/structure_change_sync_checklist.md`
+- 口径残留与空字段扫描：`scripts/qa/check_workspace_drift.py`
+
+### 7.7 QA 评分频率与阻断阈值（已固化）
+固定频率：
+- 结构性变更后必评
+- 周报发布前必评
+- 正式盘前 / 盘后 / 事件输出，若涉及候选池调整、主线排序变化、数据源降级或关键证据冲突，也必评
+
+固定阈值：
+- 脚本 FAIL → 直接阻断
+- 总分 **85–100** → 通过
+- 总分 **80–84** → 条件通过，必须列待修项与补修时点
+- 总分 **<80** → 阻断
+
+补充规则：
+- 阻断规则优先于总分
+- 周报与结构变更类输出不得以赶时间为由跳过 QA
 
 ---
 
@@ -206,12 +268,17 @@
 
 推荐优先级：
 1. 生成第一版正式盘后 / 周报
-2. 初始化 `market_state.md` 与 `sector_temperature.md`
-3. 逐只补 L2 个股公司官网 IR 精确 URL
-4. 建立 QA scorecard
-5. 把高频流程逐步脚本化
+2. 逐只补 L2 个股公司官网 IR 精确 URL
+3. 建立 QA scorecard
+4. 把高频流程逐步脚本化
+5. 视需要继续细化“算力基础设施”内部观察线
 
 ---
 
 ## 9. 最近一次人工确认
 - 2026-04-11：确认 `OPERATING_SYSTEM.md` 是顶层总纲，不是唯一项目现状记录；新增 `PROJECT_STATE.md` 作为当前状态总记录，并要求重大优化后同步回写顶层总纲，避免跑偏。
+- 2026-04-12：确认原“AI算力”主题过宽，按方案 A 正式拆分为光通信/CPO、AI芯片/国产算力、算力基础设施、AI服务器/ODM、存储芯片 五个子主题，并先执行重分类，不调整候选池名单。
+- 2026-04-12：在完成主题拆分后，继续把当前主线优先级正式重算为：光通信/CPO → 半导体设备 → 创新药（A/H） → 存储芯片 → AI芯片/国产算力 → 算力基础设施 → 恒生科技 → AI服务器/ODM → 机器人 → 商业航天。
+- 2026-04-12：确认 `AGENTS.md` 应瘦身为执行合同，只保留“该做什么、必须做什么、先看什么内容、不能做什么”；详细制度、当前状态与候选池细则分别交由 `OPERATING_SYSTEM.md`、`PROJECT_STATE.md`、`config/universe_rules.md` 承载。
+- 2026-04-12：确认个股核心池不再使用 A/HK/US/ETF 机械均分配额；当前阶段按 **A 股主战场、港股精选、美股个股暂不纳入、ETF 独立维护** 执行，并将默认区间收敛为 **A 股 14–18、港股 4–8、美股个股 0**。
+- 2026-04-12：确认 L1 重点研究宇宙当前阶段目标规模以 **40–70** 为准，不再保留旧的 **80–120** 启动期口径。

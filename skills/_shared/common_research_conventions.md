@@ -42,7 +42,8 @@
 ## 来源层级
 统一使用：
 - `Tier 1`：官方公告、财报、监管、交易所、公司原文
-- `Tier 2`：iFind、TuShare、金十等接口或聚合源
+- `Tier 2A`：iFind 非智能选股、TuShare 中更接近官方转录的结构化接口
+- `Tier 2B`：金十、iFind smart stock、主题/新闻/标签类聚合结果
 - `Tier 3`：媒体、二手解读
 
 ## 龙头标签
@@ -53,6 +54,7 @@
   3. 主观龙头名单
 - `leader_by_flow` 只是短期资金关注度加分项，不是正式入池充分条件
 - iFind smart stock 更适合发现层与情绪层，不单独作为正式结论依据
+- iFind 非智能选股默认视为 `Tier 2A`，smart stock 默认视为 `Tier 2B`
 
 ## 结论字段
 涉及单票或单行业卡片时，统一优先使用这些字段：
